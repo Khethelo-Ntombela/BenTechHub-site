@@ -8,31 +8,31 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
   <script>
     tailwind.config = {
       theme: {
         extend: {
           fontFamily: {
-            sans: ['Inter', 'sans-serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
           }
         }
       }
     }
   </script>
 </head>
-<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-[#0284c7] selection:text-white">
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-[#0284c7] selection:text-white flex flex-col min-h-screen justify-between">
 
-  <!-- Top Utility Bar -->
-  <div class="bg-[#0f172a] text-slate-300 text-xs py-2.5 px-6 border-b border-slate-800">
+  <!-- ================= TOP UTILITY BAR ================= -->
+  <div class="bg-[#0b1329] text-slate-300 text-xs py-2.5 px-4 sm:px-6 border-b border-slate-800">
     <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
-      <div class="flex items-center gap-4">
-        <span class="bg-emerald-600/30 text-emerald-400 font-semibold px-2 py-0.5 rounded text-[11px]">Level 1 B-BBEE</span>
-        <span class="hidden sm:inline text-slate-600">|</span>
-        <span class="hidden sm:inline text-slate-400">On-site Support Across Gauteng & Remote Nationwide</span>
+      <div class="flex items-center gap-3">
+        <span class="bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 font-medium px-2 py-0.5 rounded text-[11px]">Level 1 B-BBEE</span>
+        <span class="text-slate-600 hidden sm:inline">|</span>
+        <span class="text-slate-400 text-[11px] sm:text-xs">Gauteng On-Site Support & Nationwide Managed Services</span>
       </div>
-      <div class="flex items-center gap-4 font-medium text-slate-200">
+      <div class="flex items-center gap-4 text-[11px] sm:text-xs font-medium text-slate-300">
         <a href="tel:+27672033731" class="hover:text-white transition-colors">+27 67 203 3731</a>
         <span class="text-slate-600">|</span>
         <a href="mailto:info@bentechhub.co.za" class="hover:text-white transition-colors">info@bentechhub.co.za</a>
@@ -40,212 +40,274 @@
     </div>
   </div>
 
-  <!-- Navigation -->
-  <header class="sticky top-0 z-50 bg-white border-b border-slate-200 shadow-sm">
-    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
-      <a href="index.html" class="flex items-center gap-3">
-        <img src="assets/logo.png" alt="BenTechHub Logo" class="h-11 w-auto object-contain" />
+  <!-- ================= NAVIGATION ================= -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-18 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-2.5">
+        <img src="assets/logo.png" alt="BenTechHub Logo" class="h-9 sm:h-10 w-auto object-contain" />
       </a>
 
-      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
-        <a href="index.html" class="hover:text-slate-950 transition-colors pb-1">Home</a>
-        <a href="about.html" class="hover:text-slate-950 transition-colors pb-1">About Us</a>
-        <a href="services.html" class="text-[#0284c7] font-semibold border-b-2 border-[#0284c7] pb-1">Services</a>
-        <a href="academy.html" class="hover:text-slate-950 transition-colors pb-1">Academy</a>
-        <a href="talent.html" class="hover:text-slate-950 transition-colors pb-1">Talent</a>
-        <a href="contact.html" class="hover:text-slate-950 transition-colors pb-1">Contact</a>
+      <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-slate-600">
+        <a href="index.html" class="hover:text-slate-950 transition-colors">Home</a>
+        <a href="about.html" class="hover:text-slate-950 transition-colors">About Us</a>
+        <a href="services.html" class="text-[#0284c7]">Services</a>
+        <a href="academy.html" class="hover:text-slate-950 transition-colors">Academy</a>
+        <a href="talent.html" class="hover:text-slate-950 transition-colors">Talent</a>
+        <a href="contact.html" class="hover:text-slate-950 transition-colors">Contact</a>
       </nav>
 
-      <div class="hidden md:flex items-center">
-        <a href="contact.html" class="px-5 py-2.5 rounded-lg bg-[#007b5e] hover:bg-[#00684f] text-white text-sm font-semibold transition-all shadow-sm">
+      <div class="hidden md:flex items-center gap-3">
+        <a href="https://wa.me/27672033731" target="_blank" class="px-4 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold transition-colors">
+          WhatsApp Us
+        </a>
+        <a href="contact.html" class="px-4 py-2 rounded-xl bg-[#007b5e] hover:bg-[#00684f] text-white text-xs font-bold transition-colors shadow-xs">
           Request Assessment
         </a>
       </div>
 
-      <button id="menu-btn" class="md:hidden text-slate-700 hover:text-slate-950 focus:outline-none">
+      <button id="menu-btn" class="md:hidden p-2 text-slate-700 hover:text-slate-950 focus:outline-none rounded-lg hover:bg-slate-100">
         <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
       </button>
     </div>
 
-    <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-6 py-4 space-y-3">
-      <a href="index.html" class="block text-slate-700 hover:text-slate-950">Home</a>
-      <a href="about.html" class="block text-slate-700 hover:text-slate-950">About Us</a>
-      <a href="services.html" class="block text-[#0284c7] font-semibold">Services</a>
-      <a href="academy.html" class="block text-slate-700 hover:text-slate-950">Academy</a>
-      <a href="talent.html" class="block text-slate-700 hover:text-slate-950">Talent</a>
-      <a href="contact.html" class="block text-slate-700 hover:text-slate-950">Contact</a>
-      <a href="contact.html" class="block w-full text-center py-2.5 rounded-lg bg-[#007b5e] text-white font-semibold mt-2">Request Assessment</a>
+    <!-- Mobile Dropdown -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-6 py-4 space-y-3 shadow-lg">
+      <a href="index.html" class="block text-slate-700 font-medium hover:text-slate-950">Home</a>
+      <a href="about.html" class="block text-slate-700 font-medium hover:text-slate-950">About Us</a>
+      <a href="services.html" class="block text-[#0284c7] font-bold">Services</a>
+      <a href="academy.html" class="block text-slate-700 font-medium hover:text-slate-950">Academy</a>
+      <a href="talent.html" class="block text-slate-700 font-medium hover:text-slate-950">Talent</a>
+      <a href="contact.html" class="block text-slate-700 font-medium hover:text-slate-950">Contact</a>
+      <div class="pt-2 grid grid-cols-2 gap-2">
+        <a href="https://wa.me/27672033731" target="_blank" class="text-center py-2.5 rounded-xl bg-slate-100 text-slate-700 font-bold text-xs">WhatsApp</a>
+        <a href="contact.html" class="text-center py-2.5 rounded-xl bg-[#007b5e] text-white font-bold text-xs">Assessment</a>
+      </div>
     </div>
   </header>
 
-  <!-- Hero Header -->
-  <section class="bg-white py-16 sm:py-20 border-b border-slate-200 text-center">
-    <div class="max-w-4xl mx-auto px-6">
-      <span class="text-xs font-bold uppercase tracking-wider text-[#0284c7]">Turnkey Engineering</span>
-      <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-950 mt-2 tracking-tight">
-        Infrastructure Built for Performance & Reliability
-      </h1>
-      <p class="text-slate-600 text-base max-w-2xl mx-auto mt-4 leading-relaxed">
-        Professional network design, enterprise wireless coverage, Hikvision/Dahua CCTV surveillance, and proactive 24/7 managed IT operations.
-      </p>
+  <!-- ================= COMPACT HEADER & QUICK JUMP TABS ================= -->
+  <section class="bg-white border-b border-slate-200 py-6 sm:py-8 shadow-xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+        
+        <div>
+          <span class="text-[11px] font-bold uppercase tracking-wider text-[#0284c7] block">Turnkey Engineering</span>
+          <h1 class="text-xl sm:text-2xl font-bold text-slate-950 tracking-tight mt-0.5">Services & Solutions</h1>
+          <p class="text-xs sm:text-sm text-slate-500 mt-0.5">Enterprise networking, wireless systems, surveillance, and managed operations.</p>
+        </div>
+
+        <!-- Fast Anchor Jump Buttons -->
+        <div class="flex flex-wrap items-center gap-2">
+          <a href="#network" class="px-3.5 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold transition-colors">
+            Infrastructure
+          </a>
+          <a href="#wifi" class="px-3.5 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold transition-colors">
+            Wi-Fi
+          </a>
+          <a href="#cctv" class="px-3.5 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold transition-colors">
+            CCTV
+          </a>
+          <a href="#managed" class="px-3.5 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold transition-colors">
+            Managed IT
+          </a>
+        </div>
+
+      </div>
     </div>
   </section>
 
-  <!-- Service Deep Dives -->
-  <section class="py-16 max-w-7xl mx-auto px-6 space-y-12">
+  <!-- ================= DETAILED SERVICE SECTIONS ================= -->
+  <main class="py-12 max-w-7xl mx-auto px-4 sm:px-6 space-y-10 flex-1 w-full">
     
-    <!-- 1. Network Infrastructure -->
-    <div id="network" class="p-8 rounded-2xl bg-white border border-slate-200 shadow-sm grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-      <div class="lg:col-span-8 space-y-4">
+    <!-- 01. Network Infrastructure -->
+    <div id="network" class="p-6 sm:p-8 rounded-2xl bg-white border border-slate-200 shadow-xs grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+      <div class="lg:col-span-8 space-y-3">
         <span class="text-xs font-bold uppercase tracking-wider text-[#0284c7]">01. Network Infrastructure</span>
-        <h2 class="text-2xl font-bold text-slate-950">Structured Cabling, Routing & Switching</h2>
-        <p class="text-slate-600 text-sm leading-relaxed">
-          We engineer robust physical and logical network backbones to eliminate bottlenecks, ensure high throughput, and minimize downtime for mission-critical operations.
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-950">Structured Cabling, Routing & Switching</h2>
+        <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">
+          We engineer physical and logical network backbones to eliminate bottlenecks, maintain high throughput, and minimize downtime for mission-critical business systems.
         </p>
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 text-xs text-slate-700">
-          <div class="p-3.5 bg-slate-50 rounded-lg border border-slate-100">
-            <strong>• Router & Switch Config:</strong> Layer 2/3 setup, VLAN trunking, and port security.
+          <div class="p-3.5 bg-slate-50 rounded-xl border border-slate-100">
+            <strong class="text-slate-900 block mb-0.5">• Router & Switch Config:</strong>
+            <span class="text-slate-500">Layer 2/3 setup, VLAN trunking, and port security.</span>
           </div>
-          <div class="p-3.5 bg-slate-50 rounded-lg border border-slate-100">
-            <strong>• Structured Cabling:</strong> Cat6/Cat6A and Fiber termination with clean patch panels.
+          <div class="p-3.5 bg-slate-50 rounded-xl border border-slate-100">
+            <strong class="text-slate-900 block mb-0.5">• Structured Cabling:</strong>
+            <span class="text-slate-500">Cat6/Cat6A and Fiber termination with clean patch panels.</span>
           </div>
-          <div class="p-3.5 bg-slate-50 rounded-lg border border-slate-100">
-            <strong>• VLAN & Subnets:</strong> Isolated employee, guest, VoIP, and security camera networks.
+          <div class="p-3.5 bg-slate-50 rounded-xl border border-slate-100">
+            <strong class="text-slate-900 block mb-0.5">• VLAN & Subnets:</strong>
+            <span class="text-slate-500">Isolated employee, guest, VoIP, and security camera networks.</span>
           </div>
-          <div class="p-3.5 bg-slate-50 rounded-lg border border-slate-100">
-            <strong>• Network Optimization:</strong> QoS traffic prioritization and multi-ISP failovers.
+          <div class="p-3.5 bg-slate-50 rounded-xl border border-slate-100">
+            <strong class="text-slate-900 block mb-0.5">• Network Optimization:</strong>
+            <span class="text-slate-500">QoS traffic prioritization and multi-ISP failovers.</span>
           </div>
         </div>
       </div>
-      <div class="lg:col-span-4 bg-slate-50 p-6 rounded-xl border border-slate-200 text-center">
-        <h3 class="font-bold text-slate-950 text-sm mb-2">Need a Network Audit?</h3>
-        <p class="text-xs text-slate-500 mb-4">We test your existing cabling, switch throughput, and latency.</p>
-        <a href="contact.html" class="px-4 py-2.5 bg-[#007b5e] hover:bg-[#00684f] text-white rounded-lg text-xs font-semibold inline-block transition-colors">Book Site Inspection</a>
+      <div class="lg:col-span-4 bg-slate-50 p-6 rounded-2xl border border-slate-200 text-center">
+        <h3 class="font-bold text-slate-950 text-sm mb-1">Need a Network Audit?</h3>
+        <p class="text-xs text-slate-500 mb-4">We test existing cabling runs, switch throughput, and latency.</p>
+        <a href="contact.html" class="px-4 py-2.5 bg-[#007b5e] hover:bg-[#00684f] text-white rounded-xl text-xs font-bold inline-block transition-colors shadow-xs">
+          Book Site Inspection
+        </a>
       </div>
     </div>
 
-    <!-- 2. Wi-Fi Solutions -->
-    <div id="wifi" class="p-8 rounded-2xl bg-white border border-slate-200 shadow-sm grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-      <div class="lg:col-span-8 space-y-4">
+    <!-- 02. Wi-Fi Solutions -->
+    <div id="wifi" class="p-6 sm:p-8 rounded-2xl bg-white border border-slate-200 shadow-xs grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+      <div class="lg:col-span-8 space-y-3">
         <span class="text-xs font-bold uppercase tracking-wider text-[#007b5e]">02. Wireless Connectivity</span>
-        <h2 class="text-2xl font-bold text-slate-950">Enterprise Wi-Fi & Mesh Deployments</h2>
-        <p class="text-slate-600 text-sm leading-relaxed">
-          High-density wireless connectivity with zero dead zones. We deploy seamless roaming access points for multi-story offices, commercial venues, and residential homes.
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-950">Enterprise Wi-Fi & Mesh Deployments</h2>
+        <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">
+          High-density wireless connectivity with zero dead zones. We deploy seamless roaming access points for multi-story offices, commercial venues, and residential spaces.
         </p>
         <ul class="space-y-2 text-xs text-slate-700 pt-2">
-          <li>✓ <strong>Indoor & Outdoor Access Points:</strong> Weatherproof long-range coverage for warehouses and perimeters.</li>
-          <li>✓ <strong>Seamless Mesh Roaming:</strong> Zero packet drop when moving between conference rooms and workspaces.</li>
-          <li>✓ <strong>Guest Network Isolation:</strong> Secure captive portals with custom bandwidth throttling.</li>
-          <li>✓ <strong>Heatmap Site Surveys:</strong> Spectrum analysis to detect and eliminate signal interference.</li>
+          <li class="flex items-start gap-2">
+            <span class="text-emerald-600 font-bold">✓</span>
+            <span><strong>Indoor & Outdoor Access Points:</strong> Weatherproof long-range coverage for warehouses and perimeter areas.</span>
+          </li>
+          <li class="flex items-start gap-2">
+            <span class="text-emerald-600 font-bold">✓</span>
+            <span><strong>Seamless Mesh Roaming:</strong> Zero packet drop when moving between boardrooms and open workspaces.</span>
+          </li>
+          <li class="flex items-start gap-2">
+            <span class="text-emerald-600 font-bold">✓</span>
+            <span><strong>Guest Network Isolation:</strong> Secure captive portals with custom bandwidth limits to preserve core business speed.</span>
+          </li>
+          <li class="flex items-start gap-2">
+            <span class="text-emerald-600 font-bold">✓</span>
+            <span><strong>Heatmap Site Surveys:</strong> Spectrum analysis to detect and resolve frequency interference.</span>
+          </li>
         </ul>
       </div>
-      <div class="lg:col-span-4 bg-slate-50 p-6 rounded-xl border border-slate-200 text-center">
-        <h3 class="font-bold text-slate-950 text-sm mb-2">Eliminate Dead Zones</h3>
-        <p class="text-xs text-slate-500 mb-4">Get guaranteed wireless coverage across your entire facility.</p>
-        <a href="contact.html" class="px-4 py-2.5 bg-[#007b5e] hover:bg-[#00684f] text-white rounded-lg text-xs font-semibold inline-block transition-colors">Request Wi-Fi Survey</a>
+      <div class="lg:col-span-4 bg-slate-50 p-6 rounded-2xl border border-slate-200 text-center">
+        <h3 class="font-bold text-slate-950 text-sm mb-1">Eliminate Dead Zones</h3>
+        <p class="text-xs text-slate-500 mb-4">Get guaranteed wireless coverage across your entire building.</p>
+        <a href="contact.html" class="px-4 py-2.5 bg-[#007b5e] hover:bg-[#00684f] text-white rounded-xl text-xs font-bold inline-block transition-colors shadow-xs">
+          Request Wi-Fi Survey
+        </a>
       </div>
     </div>
 
-    <!-- 3. CCTV & Security -->
-    <div id="cctv" class="p-8 rounded-2xl bg-white border border-slate-200 shadow-sm grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-      <div class="lg:col-span-8 space-y-4">
+    <!-- 03. CCTV & Security -->
+    <div id="cctv" class="p-6 sm:p-8 rounded-2xl bg-white border border-slate-200 shadow-xs grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+      <div class="lg:col-span-8 space-y-3">
         <span class="text-xs font-bold uppercase tracking-wider text-[#0284c7]">03. Surveillance & Security</span>
-        <h2 class="text-2xl font-bold text-slate-950">Hikvision & Dahua CCTV Solutions</h2>
-        <p class="text-slate-600 text-sm leading-relaxed">
-          Industry-standard IP and analog CCTV surveillance. We install high-definition camera systems with cloud remote viewing so you can monitor your premises 24/7 from your phone.
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-950">Hikvision & Dahua CCTV Solutions</h2>
+        <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">
+          Industry-standard IP and analog CCTV surveillance. We install high-definition camera systems with cloud remote viewing so you can monitor your premises 24/7 from your phone or PC.
         </p>
         <ul class="space-y-2 text-xs text-slate-700 pt-2">
-          <li>✓ <strong>Hikvision & Dahua Integrations:</strong> Official hardware deployments with night vision and smart AI motion detection.</li>
-          <li>✓ <strong>NVR RAID Storage:</strong> Secure multi-terabyte on-premise video storage with automated failover.</li>
-          <li>✓ <strong>Remote Mobile View:</strong> Encrypted live streams accessible via iOS and Android apps.</li>
-          <li>✓ <strong>Perimeter Security Audits:</strong> Complete site mapping to eliminate blind spots.</li>
+          <li class="flex items-start gap-2">
+            <span class="text-[#0284c7] font-bold">✓</span>
+            <span><strong>Hikvision & Dahua Hardware:</strong> Official deployments with smart AI motion detection and night vision.</span>
+          </li>
+          <li class="flex items-start gap-2">
+            <span class="text-[#0284c7] font-bold">✓</span>
+            <span><strong>NVR RAID Storage:</strong> Secure on-premise video storage with automated failover and backup retention.</span>
+          </li>
+          <li class="flex items-start gap-2">
+            <span class="text-[#0284c7] font-bold">✓</span>
+            <span><strong>Remote Live View:</strong> Encrypted live streams accessible via iOS and Android apps.</span>
+          </li>
+          <li class="flex items-start gap-2">
+            <span class="text-[#0284c7] font-bold">✓</span>
+            <span><strong>Perimeter Security Mapping:</strong> Strategic camera placement to eliminate blind spots across entrances and exits.</span>
+          </li>
         </ul>
       </div>
-      <div class="lg:col-span-4 bg-slate-50 p-6 rounded-xl border border-slate-200 text-center">
-        <h3 class="font-bold text-slate-950 text-sm mb-2">Protect Your Assets</h3>
-        <p class="text-xs text-slate-500 mb-4">Schedule a CCTV design consultation for your building.</p>
-        <a href="contact.html" class="px-4 py-2.5 bg-[#007b5e] hover:bg-[#00684f] text-white rounded-lg text-xs font-semibold inline-block transition-colors">Get CCTV Quote</a>
+      <div class="lg:col-span-4 bg-slate-50 p-6 rounded-2xl border border-slate-200 text-center">
+        <h3 class="font-bold text-slate-950 text-sm mb-1">Protect Your Facilities</h3>
+        <p class="text-xs text-slate-500 mb-4">Schedule an on-site CCTV design consultation.</p>
+        <a href="contact.html" class="px-4 py-2.5 bg-[#007b5e] hover:bg-[#00684f] text-white rounded-xl text-xs font-bold inline-block transition-colors shadow-xs">
+          Get CCTV Quote
+        </a>
       </div>
     </div>
 
-    <!-- 4. Managed IT -->
-    <div id="managed" class="p-8 rounded-2xl bg-white border border-slate-200 shadow-sm grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-      <div class="lg:col-span-8 space-y-4">
+    <!-- 04. Managed IT Services -->
+    <div id="managed" class="p-6 sm:p-8 rounded-2xl bg-white border border-slate-200 shadow-xs grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+      <div class="lg:col-span-8 space-y-3">
         <span class="text-xs font-bold uppercase tracking-wider text-[#007b5e]">04. IT Operations</span>
-        <h2 class="text-2xl font-bold text-slate-950">Managed IT Services & SLA Support</h2>
-        <p class="text-slate-600 text-sm leading-relaxed">
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-950">Managed IT Services & SLA Support</h2>
+        <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">
           Proactive maintenance, automated backups, and helpdesk support. We act as your external IT team so your staff can focus on core business operations.
         </p>
         <ul class="space-y-2 text-xs text-slate-700 pt-2">
-          <li>✓ <strong>Fast Helpdesk:</strong> Remote support and on-site Gauteng dispatch.</li>
-          <li>✓ <strong>Automated Data Backups:</strong> Redundant cloud and local disaster recovery management.</li>
-          <li>✓ <strong>Security Patching:</strong> Operating system and software updates to block exploits.</li>
-          <li>✓ <strong>Strategic IT Advisory:</strong> Hardware lifecycle planning and infrastructure budget forecasting.</li>
+          <li class="flex items-start gap-2">
+            <span class="text-emerald-600 font-bold">✓</span>
+            <span><strong>Rapid Helpdesk:</strong> Remote troubleshooting and on-site Gauteng dispatch when hardware fails.</span>
+          </li>
+          <li class="flex items-start gap-2">
+            <span class="text-emerald-600 font-bold">✓</span>
+            <span><strong>Automated Data Backups:</strong> Redundant cloud and local disaster recovery management.</span>
+          </li>
+          <li class="flex items-start gap-2">
+            <span class="text-emerald-600 font-bold">✓</span>
+            <span><strong>Security Patching:</strong> Operating system and firmware updates to block vulnerabilities.</span>
+          </li>
+          <li class="flex items-start gap-2">
+            <span class="text-emerald-600 font-bold">✓</span>
+            <span><strong>Strategic IT Advisory:</strong> Hardware lifecycle planning and infrastructure budget forecasting.</span>
+          </li>
         </ul>
       </div>
-      <div class="lg:col-span-4 bg-slate-50 p-6 rounded-xl border border-slate-200 text-center">
-        <h3 class="font-bold text-slate-950 text-sm mb-2">Monthly IT Packages</h3>
-        <p class="text-xs text-slate-500 mb-4">Predictable fixed support starting from R999/month.</p>
-        <a href="index.html#packages" class="px-4 py-2.5 bg-[#007b5e] hover:bg-[#00684f] text-white rounded-lg text-xs font-semibold inline-block transition-colors">View Support Packages</a>
+      <div class="lg:col-span-4 bg-slate-50 p-6 rounded-2xl border border-slate-200 text-center">
+        <h3 class="font-bold text-slate-950 text-sm mb-1">Monthly IT Retainers</h3>
+        <p class="text-xs text-slate-500 mb-4">Fixed, transparent support starting from R999/month.</p>
+        <a href="index.html#packages" class="px-4 py-2.5 bg-[#007b5e] hover:bg-[#00684f] text-white rounded-xl text-xs font-bold inline-block transition-colors shadow-xs">
+          View Support Packages
+        </a>
       </div>
     </div>
 
-  </section>
+  </main>
 
-  <!-- Global Footer -->
-<footer class="bg-[#0f172a] text-slate-400 py-12 border-t border-slate-800 text-sm">
-  <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-8">
-    
-    <!-- Brand Title -->
-    <div>
-      <a href="index.html" class="inline-block text-xl font-bold tracking-tight text-white">
-        BenTech<span class="text-[#0284c7]">Hub</span>
-      </a>
-      <p class="mt-2 text-xs text-slate-400 leading-relaxed">
-        Professional Network, Security and IT Solutions for Homes, SMEs and Enterprises.
-      </p>
-      <div class="mt-4 inline-block bg-slate-800 border border-slate-700 px-2.5 py-1 rounded text-xs text-emerald-400 font-medium">
-        Level 1 B-BBEE Contributor
+  <!-- ================= GLOBAL FOOTER ================= -->
+  <footer class="bg-[#0b1329] text-slate-400 py-12 border-t border-slate-800 text-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 grid grid-cols-1 md:grid-cols-4 gap-8">
+      <div>
+        <a href="index.html" class="inline-block text-xl font-bold tracking-tight text-white">
+          BenTech<span class="text-[#0284c7]">Hub</span>
+        </a>
+        <p class="mt-2 text-xs text-slate-400 leading-relaxed">Professional Network, Security and IT Solutions for Homes, SMEs and Enterprises.</p>
+        <div class="mt-4 inline-block bg-slate-800 border border-slate-700 px-2.5 py-1 rounded text-xs text-emerald-400 font-medium">
+          Level 1 B-BBEE Contributor
+        </div>
+      </div>
+      <div>
+        <h4 class="text-white font-semibold mb-3">Solutions</h4>
+        <ul class="space-y-2 text-xs">
+          <li><a href="services.html#network" class="hover:text-white transition-colors">Network Infrastructure</a></li>
+          <li><a href="services.html#wifi" class="hover:text-white transition-colors">Wi-Fi Coverage</a></li>
+          <li><a href="services.html#cctv" class="hover:text-white transition-colors">CCTV & Security</a></li>
+          <li><a href="index.html#packages" class="hover:text-white transition-colors">Managed IT Support</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-white font-semibold mb-3">Ecosystem</h4>
+        <ul class="space-y-2 text-xs">
+          <li><a href="academy.html" class="hover:text-white transition-colors">Cisco Certification Courses</a></li>
+          <li><a href="talent.html" class="hover:text-white transition-colors">Tech Talent Pool</a></li>
+          <li><a href="about.html" class="hover:text-white transition-colors">About & Leadership</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-white font-semibold mb-3">Direct Contact</h4>
+        <p class="text-xs">Gauteng, South Africa</p>
+        <a href="tel:+27672033731" class="block text-xs mt-2 text-slate-200 hover:text-white">+27 67 203 3731</a>
+        <a href="mailto:info@bentechhub.co.za" class="block text-xs text-slate-200 hover:text-white">info@bentechhub.co.za</a>
+        <a href="https://wa.me/27672033731" target="_blank" class="inline-flex items-center gap-2 mt-4 px-3.5 py-1.5 rounded-lg bg-[#007b5e] hover:bg-[#00684f] text-white text-xs font-semibold shadow-sm transition-colors">
+          WhatsApp Us
+        </a>
       </div>
     </div>
-
-    <!-- Solutions -->
-    <div>
-      <h4 class="text-white font-semibold mb-3">Solutions</h4>
-      <ul class="space-y-2 text-xs">
-        <li><a href="services.html#network" class="hover:text-white transition-colors">Network Infrastructure</a></li>
-        <li><a href="services.html#wifi" class="hover:text-white transition-colors">Wi-Fi Coverage</a></li>
-        <li><a href="services.html#cctv" class="hover:text-white transition-colors">CCTV & Security</a></li>
-        <li><a href="index.html#packages" class="hover:text-white transition-colors">Managed IT Support</a></li>
-      </ul>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 mt-12 pt-6 border-t border-slate-800 flex flex-col md:flex-row justify-between items-center text-xs text-slate-500">
+      <p>© 2026 BenTechHub (Pty) Ltd. Reg: K2026222882. All rights reserved.</p>
     </div>
-
-    <!-- Ecosystem -->
-    <div>
-      <h4 class="text-white font-semibold mb-3">Ecosystem</h4>
-      <ul class="space-y-2 text-xs">
-        <li><a href="academy.html" class="hover:text-white transition-colors">Cisco Certification Courses</a></li>
-        <li><a href="talent.html" class="hover:text-white transition-colors">Tech Talent Pool</a></li>
-        <li><a href="about.html" class="hover:text-white transition-colors">About & Leadership</a></li>
-      </ul>
-    </div>
-
-    <!-- Direct Contact -->
-    <div>
-      <h4 class="text-white font-semibold mb-3">Direct Contact</h4>
-      <p class="text-xs">Gauteng, South Africa</p>
-      <a href="tel:+27672033731" class="block text-xs mt-2 text-slate-200 hover:text-white">+27 67 203 3731</a>
-      <a href="mailto:info@bentechhub.co.za" class="block text-xs text-slate-200 hover:text-white">info@bentechhub.co.za</a>
-      <a href="https://wa.me/27672033731" target="_blank" class="inline-flex items-center gap-2 mt-4 px-3.5 py-1.5 rounded-lg bg-[#007b5e] hover:bg-[#00684f] text-white text-xs font-semibold shadow-sm transition-colors">
-        WhatsApp Us
-      </a>
-    </div>
-  </div>
-
-  <div class="max-w-7xl mx-auto px-6 mt-12 pt-6 border-t border-slate-800 flex flex-col md:flex-row justify-between items-center text-xs text-slate-500">
-    <p>© 2026 BenTechHub (Pty) Ltd. Reg: K2026222882. All rights reserved.</p>
-  </div>
-</footer>
+  </footer>
 
   <script>
     const menuBtn = document.getElementById('menu-btn');
