@@ -3,19 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>BenTechHub | Business Technology Solutions</title>
+  <title>BenTechHub | Business Technology & Network Solutions</title>
   
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
   <script>
     tailwind.config = {
       theme: {
         extend: {
           fontFamily: {
-            sans: ['Inter', 'sans-serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
           }
         }
       }
@@ -24,15 +24,15 @@
 </head>
 <body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-[#0284c7] selection:text-white">
 
-  <!-- Top Utility Bar -->
-  <div class="bg-[#0f172a] text-slate-300 text-xs py-2.5 px-6 border-b border-slate-800">
+  <!-- ================= TOP UTILITY BAR ================= -->
+  <div class="bg-[#0b1329] text-slate-300 text-xs py-2.5 px-4 sm:px-6 border-b border-slate-800">
     <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
-      <div class="flex items-center gap-4">
-        <span class="bg-emerald-600/30 text-emerald-400 font-semibold px-2 py-0.5 rounded text-[11px]">Level 1 B-BBEE</span>
-        <span class="hidden sm:inline text-slate-600">|</span>
-        <span class="hidden sm:inline text-slate-400">On-site Support Across Gauteng & Remote Nationwide</span>
+      <div class="flex items-center gap-3">
+        <span class="bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 font-medium px-2 py-0.5 rounded text-[11px]">Level 1 B-BBEE</span>
+        <span class="text-slate-600 hidden sm:inline">|</span>
+        <span class="text-slate-400 text-[11px] sm:text-xs">Gauteng On-Site Support & Nationwide Managed Services</span>
       </div>
-      <div class="flex items-center gap-4 font-medium text-slate-200">
+      <div class="flex items-center gap-4 text-[11px] sm:text-xs font-medium text-slate-300">
         <a href="tel:+27672033731" class="hover:text-white transition-colors">+27 67 203 3731</a>
         <span class="text-slate-600">|</span>
         <a href="mailto:info@bentechhub.co.za" class="hover:text-white transition-colors">info@bentechhub.co.za</a>
@@ -40,113 +40,144 @@
     </div>
   </div>
 
-  <!-- Navigation -->
-  <header class="sticky top-0 z-50 bg-white border-b border-slate-200 shadow-sm">
-    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
-      <a href="index.html" class="flex items-center gap-3">
-        <img src="assets/logo.png" alt="BenTechHub Logo" class="h-11 w-auto object-contain" />
+  <!-- ================= MAIN HEADER ================= -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-18 flex items-center justify-between">
+      
+      <a href="index.html" class="flex items-center gap-2.5">
+        <img src="assets/logo.png" alt="BenTechHub Logo" class="h-9 sm:h-10 w-auto object-contain" />
       </a>
 
-      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
-        <a href="index.html" class="text-[#0284c7] font-semibold border-b-2 border-[#0284c7] pb-1">Home</a>
-        <a href="about.html" class="hover:text-slate-950 transition-colors pb-1">About Us</a>
-        <a href="services.html" class="hover:text-slate-950 transition-colors pb-1">Services</a>
-        <a href="academy.html" class="hover:text-slate-950 transition-colors pb-1">Academy</a>
-        <a href="talent.html" class="hover:text-slate-950 transition-colors pb-1">Talent</a>
-        <a href="contact.html" class="hover:text-slate-950 transition-colors pb-1">Contact</a>
+      <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-slate-600">
+        <a href="index.html" class="text-[#0284c7]">Home</a>
+        <a href="about.html" class="hover:text-slate-950 transition-colors">About Us</a>
+        <a href="services.html" class="hover:text-slate-950 transition-colors">Services</a>
+        <a href="academy.html" class="hover:text-slate-950 transition-colors">Academy</a>
+        <a href="talent.html" class="hover:text-slate-950 transition-colors">Talent</a>
+        <a href="contact.html" class="hover:text-slate-950 transition-colors">Contact</a>
       </nav>
 
-      <div class="hidden md:flex items-center">
-        <a href="contact.html" class="px-5 py-2.5 rounded-lg bg-[#007b5e] hover:bg-[#00684f] text-white text-sm font-semibold transition-all shadow-sm">
+      <div class="hidden md:flex items-center gap-3">
+        <a href="https://wa.me/27672033731" target="_blank" class="px-4 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold transition-colors">
+          WhatsApp Us
+        </a>
+        <a href="contact.html" class="px-4 py-2 rounded-xl bg-[#007b5e] hover:bg-[#00684f] text-white text-xs font-bold transition-colors shadow-xs">
           Request Assessment
         </a>
       </div>
 
-      <button id="menu-btn" class="md:hidden text-slate-700 hover:text-slate-950 focus:outline-none">
+      <button id="menu-btn" class="md:hidden p-2 text-slate-700 hover:text-slate-950 focus:outline-none rounded-lg hover:bg-slate-100">
         <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
       </button>
     </div>
 
     <!-- Mobile Dropdown -->
-    <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-6 py-4 space-y-3">
-      <a href="index.html" class="block text-[#0284c7] font-semibold">Home</a>
-      <a href="about.html" class="block text-slate-700 hover:text-slate-950">About Us</a>
-      <a href="services.html" class="block text-slate-700 hover:text-slate-950">Services</a>
-      <a href="academy.html" class="block text-slate-700 hover:text-slate-950">Academy</a>
-      <a href="talent.html" class="block text-slate-700 hover:text-slate-950">Talent</a>
-      <a href="contact.html" class="block text-slate-700 hover:text-slate-950">Contact</a>
-      <a href="contact.html" class="block w-full text-center py-2.5 rounded-lg bg-[#007b5e] text-white font-semibold mt-2">Request Assessment</a>
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-6 py-4 space-y-3 shadow-lg">
+      <a href="index.html" class="block text-[#0284c7] font-bold">Home</a>
+      <a href="about.html" class="block text-slate-700 font-medium hover:text-slate-950">About Us</a>
+      <a href="services.html" class="block text-slate-700 font-medium hover:text-slate-950">Services</a>
+      <a href="academy.html" class="block text-slate-700 font-medium hover:text-slate-950">Academy</a>
+      <a href="talent.html" class="block text-slate-700 font-medium hover:text-slate-950">Talent</a>
+      <a href="contact.html" class="block text-slate-700 font-medium hover:text-slate-950">Contact</a>
+      <div class="pt-2 grid grid-cols-2 gap-2">
+        <a href="https://wa.me/27672033731" target="_blank" class="text-center py-2.5 rounded-xl bg-slate-100 text-slate-700 font-bold text-xs">WhatsApp</a>
+        <a href="contact.html" class="text-center py-2.5 rounded-xl bg-[#007b5e] text-white font-bold text-xs">Assessment</a>
+      </div>
     </div>
   </header>
 
-  <!-- ================= HERO SECTION ================= -->
-  <section class="bg-white py-16 sm:py-20 border-b border-slate-200">
-    <div class="max-w-7xl mx-auto px-6">
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+  <!-- ================= HERO WITH TECHNICAL PREVIEW ================= -->
+  <section class="relative bg-gradient-to-b from-white via-slate-50 to-slate-100/70 pt-10 sm:pt-16 pb-16 sm:pb-24 border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
         
-        <div class="lg:col-span-7 space-y-6">
-          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-50 border border-blue-200 text-[#0284c7] text-xs font-semibold">
-            <span class="w-1.5 h-1.5 rounded-full bg-[#0284c7]"></span> Business Technology Solutions
+        <!-- Left Column: Copy & Actions -->
+        <div class="lg:col-span-7 space-y-6 text-left">
+          
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-50 border border-blue-200 text-[#0284c7] text-xs font-bold">
+            <span class="w-2 h-2 rounded-full bg-[#0284c7]"></span>
+            <span>DESIGN. BUILD. CONNECT.</span>
           </div>
 
-          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-slate-950 leading-[1.15] tracking-tight">
-            Professional Network, Security & IT Infrastructure
+          <h1 class="text-3xl sm:text-5xl lg:text-[52px] font-extrabold text-slate-950 leading-[1.15] tracking-tight">
+            Reliable Business IT, CCTV & <span class="text-[#0284c7]">Network Infrastructure</span>
           </h1>
 
-          <p class="text-slate-600 text-base sm:text-lg leading-relaxed max-w-xl">
-            We design, deploy, and support dependable tech infrastructure for homes, SMEs, and enterprise workspaces across South Africa.
+          <p class="text-slate-600 text-sm sm:text-base leading-relaxed max-w-xl">
+            We install, configure, and maintain high-uptime networking, Wi-Fi coverage, security surveillance, and managed helpdesk support for growing African enterprises.
           </p>
 
-          <div class="flex flex-wrap gap-4 pt-2">
-            <a href="contact.html" class="px-6 py-3.5 rounded-lg bg-[#007b5e] hover:bg-[#00684f] text-white font-semibold text-sm transition-colors shadow-sm">
-              Request Free Assessment
+          <div class="flex flex-col sm:flex-row gap-3 pt-2">
+            <a href="contact.html" class="px-6 py-3.5 rounded-xl bg-[#007b5e] hover:bg-[#00684f] text-white font-bold text-sm text-center transition-all shadow-sm flex items-center justify-center gap-2">
+              <span>Request Free Assessment</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
             </a>
-            <a href="#packages" class="px-6 py-3.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-800 font-semibold text-sm transition-colors">
-              View Solutions & Pricing
+            <a href="#packages" class="px-6 py-3.5 rounded-xl bg-white hover:bg-slate-100 text-slate-700 font-bold text-sm text-center border border-slate-200 shadow-xs transition-colors">
+              Explore Pricing & Plans
             </a>
           </div>
+
+          <!-- Trust Badges -->
+          <div class="pt-4 border-t border-slate-200/80 grid grid-cols-3 gap-3 max-w-lg text-left">
+            <div>
+              <span class="block text-sm sm:text-base font-extrabold text-slate-900">100%</span>
+              <span class="text-[11px] text-slate-500 font-medium">Vendor-Neutral</span>
+            </div>
+            <div>
+              <span class="block text-sm sm:text-base font-extrabold text-slate-900">24/7</span>
+              <span class="text-[11px] text-slate-500 font-medium">Monitoring SLA</span>
+            </div>
+            <div>
+              <span class="block text-sm sm:text-base font-extrabold text-slate-900">Level 1</span>
+              <span class="text-[11px] text-slate-500 font-medium">B-BBEE Certified</span>
+            </div>
+          </div>
+
         </div>
 
-        <!-- Right: Business Value Grid (Replaced with Corporate SVGs) -->
-        <div class="lg:col-span-5 grid grid-cols-2 gap-4">
-          <div class="p-5 rounded-xl bg-slate-50 border border-slate-200">
-            <div class="w-10 h-10 rounded-lg bg-blue-100/80 text-[#0284c7] flex items-center justify-center mb-3">
-              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
-              </svg>
+        <!-- Right Column: Interactive Infrastructure Dashboard Mockup -->
+        <div class="lg:col-span-5">
+          <div class="rounded-2xl bg-[#0f172a] border border-slate-800 p-5 sm:p-6 text-white shadow-xl">
+            <div class="flex items-center justify-between pb-4 border-b border-slate-800">
+              <div class="flex items-center gap-2">
+                <span class="w-3 h-3 rounded-full bg-rose-500"></span>
+                <span class="w-3 h-3 rounded-full bg-amber-500"></span>
+                <span class="w-3 h-3 rounded-full bg-emerald-500"></span>
+              </div>
+              <span class="text-[11px] font-mono text-slate-400 font-medium">BenTechHub Operations</span>
             </div>
-            <h3 class="font-bold text-slate-900 text-sm">Reliable Solutions</h3>
-            <p class="text-xs text-slate-500 mt-1">Built for high network uptime and daily operational resilience.</p>
-          </div>
 
-          <div class="p-5 rounded-xl bg-slate-50 border border-slate-200">
-            <div class="w-10 h-10 rounded-lg bg-emerald-100/80 text-[#007b5e] flex items-center justify-center mb-3">
-              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/>
-              </svg>
-            </div>
-            <h3 class="font-bold text-slate-900 text-sm">Secure Systems</h3>
-            <p class="text-xs text-slate-500 mt-1">Protecting physical perimeters and digital workplace data 24/7.</p>
-          </div>
+            <div class="mt-4 space-y-3 font-mono text-xs">
+              <div class="p-3 rounded-xl bg-slate-900 border border-slate-800 flex justify-between items-center">
+                <span class="text-slate-400">Network Availability</span>
+                <span class="text-emerald-400 font-bold">99.9% Optimal</span>
+              </div>
 
-          <div class="p-5 rounded-xl bg-slate-50 border border-slate-200">
-            <div class="w-10 h-10 rounded-lg bg-sky-100/80 text-[#0284c7] flex items-center justify-center mb-3">
-              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-5 0a4 4 0 11-8 0 4 4 0 018 0z"/>
-              </svg>
-            </div>
-            <h3 class="font-bold text-slate-900 text-sm">Expert Support</h3>
-            <p class="text-xs text-slate-500 mt-1">Direct access to certified technical specialists when you need it.</p>
-          </div>
+              <div class="p-3 rounded-xl bg-slate-900 border border-slate-800 space-y-1.5 text-[11px]">
+                <div class="flex justify-between text-slate-400">
+                  <span>Structured Cabling & Rack</span>
+                  <span class="text-white">Active</span>
+                </div>
+                <div class="flex justify-between text-slate-400">
+                  <span>IP CCTV Streams (Hikvision/Dahua)</span>
+                  <span class="text-emerald-400">Online</span>
+                </div>
+                <div class="flex justify-between text-slate-400">
+                  <span>Power Backup / Failover</span>
+                  <span class="text-cyan-400">Standby Ready</span>
+                </div>
+              </div>
 
-          <div class="p-5 rounded-xl bg-slate-50 border border-slate-200">
-            <div class="w-10 h-10 rounded-lg bg-emerald-100/80 text-[#007b5e] flex items-center justify-center mb-3">
-              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/>
-              </svg>
+              <div class="p-3 rounded-xl bg-emerald-950/40 border border-emerald-500/30 text-emerald-300 flex items-center justify-between">
+                <span class="text-[11px]">Rapid On-Site Dispatch</span>
+                <span class="font-bold text-[11px]">Gauteng Wide</span>
+              </div>
             </div>
-            <h3 class="font-bold text-slate-900 text-sm">Future-Ready</h3>
-            <p class="text-xs text-slate-500 mt-1">Scalable architectures engineered to expand with your company.</p>
+
+            <div class="mt-4 pt-3 border-t border-slate-800/80 flex justify-between items-center text-[11px] text-slate-400">
+              <span>Need immediate assistance?</span>
+              <a href="https://wa.me/27672033731" target="_blank" class="text-emerald-400 font-semibold hover:underline">Chat with Engineer →</a>
+            </div>
           </div>
         </div>
 
@@ -154,122 +185,107 @@
     </div>
   </section>
 
-  <!-- ================= SERVICES SECTION ================= -->
-  <section class="py-20 max-w-7xl mx-auto px-6">
+  <!-- ================= CORE CAPABILITIES ================= -->
+  <section class="py-16 sm:py-20 max-w-7xl mx-auto px-4 sm:px-6">
     <div class="flex flex-col md:flex-row md:items-end justify-between mb-12">
       <div>
-        <span class="text-xs font-bold uppercase tracking-wider text-[#0284c7]">What We Do</span>
-        <h2 class="text-3xl font-extrabold text-slate-950 mt-1">Our Core Services</h2>
+        <span class="text-xs font-bold uppercase tracking-wider text-[#0284c7]">Engineered For Performance</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-950 mt-1">Core Technology Solutions</h2>
       </div>
-      <p class="text-slate-600 text-sm max-w-md mt-3 md:mt-0">
-        Turnkey technological solutions structured to keep your business connected, secure, and operational.
+      <p class="text-slate-500 text-xs sm:text-sm max-w-md mt-2 md:mt-0">
+        Dependable physical setups and proactive management that eliminate downtime and streamline daily operations.
       </p>
     </div>
 
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
       
-      <!-- Service 1: Network Infrastructure -->
-      <div class="bg-white rounded-xl border border-slate-200 p-6 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+      <!-- Card 1 -->
+      <div class="p-6 rounded-2xl bg-white border border-slate-200 shadow-xs hover:border-[#0284c7] transition-all flex flex-col justify-between">
         <div>
-          <div class="w-12 h-12 rounded-xl bg-blue-50 border border-blue-100 text-[#0284c7] flex items-center justify-center mb-4">
-            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2v-4a2 2 0 00-2-2"/>
-            </svg>
+          <div class="w-11 h-11 rounded-xl bg-blue-50 border border-blue-100 text-[#0284c7] flex items-center justify-center mb-4">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2v-4a2 2 0 00-2-2"/></svg>
           </div>
-          <h3 class="text-lg font-bold text-slate-950 mb-2">Network Infrastructure</h3>
-          <ul class="text-xs text-slate-600 space-y-2 mt-4">
-            <li class="flex items-start gap-2">• <span>Router & switch configuration</span></li>
-            <li class="flex items-start gap-2">• <span>Structured cabling & patch bays</span></li>
-            <li class="flex items-start gap-2">• <span>VLAN deployment & subnetting</span></li>
-            <li class="flex items-start gap-2">• <span>Network traffic optimization</span></li>
+          <h3 class="text-base font-bold text-slate-950 mb-1">Network Infrastructure</h3>
+          <p class="text-xs text-slate-500 mb-3">Structured Cabling & Routing</p>
+          <ul class="text-xs text-slate-600 space-y-1.5">
+            <li>• Cat6/Fiber Cable Pulling</li>
+            <li>• Switch & Router Configuration</li>
+            <li>• VLAN Segmentation</li>
           </ul>
         </div>
-        <div class="pt-6 mt-6 border-t border-slate-100">
-          <a href="services.html#network" class="text-xs font-bold text-[#0284c7] hover:underline flex items-center gap-1">
-            Explore Infrastructure →
-          </a>
+        <div class="pt-4 mt-4 border-t border-slate-100">
+          <a href="services.html#network" class="text-xs font-bold text-[#0284c7] hover:underline flex items-center gap-1">Learn More →</a>
         </div>
       </div>
 
-      <!-- Service 2: Wi-Fi Solutions -->
-      <div class="bg-white rounded-xl border border-slate-200 p-6 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+      <!-- Card 2 -->
+      <div class="p-6 rounded-2xl bg-white border border-slate-200 shadow-xs hover:border-[#007b5e] transition-all flex flex-col justify-between">
         <div>
-          <div class="w-12 h-12 rounded-xl bg-emerald-50 border border-emerald-100 text-[#007b5e] flex items-center justify-center mb-4">
-            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.111 16.404a5.5 5.5 0 017.778 0M12 20h.01m-7.08-7.071c3.904-3.905 10.236-3.905 14.141 0M1.394 9.393c5.857-5.857 15.355-5.857 21.213 0"/>
-            </svg>
+          <div class="w-11 h-11 rounded-xl bg-emerald-50 border border-emerald-100 text-[#007b5e] flex items-center justify-center mb-4">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.111 16.404a5.5 5.5 0 017.778 0M12 20h.01m-7.08-7.071c3.904-3.905 10.236-3.905 14.141 0M1.394 9.393c5.857-5.857 15.355-5.857 21.213 0"/></svg>
           </div>
-          <h3 class="text-lg font-bold text-slate-950 mb-2">Wi-Fi Solutions</h3>
-          <ul class="text-xs text-slate-600 space-y-2 mt-4">
-            <li class="flex items-start gap-2">• <span>Indoor & outdoor long-range coverage</span></li>
-            <li class="flex items-start gap-2">• <span>Mesh Wi-Fi roaming architecture</span></li>
-            <li class="flex items-start gap-2">• <span>Enterprise wireless security</span></li>
-            <li class="flex items-start gap-2">• <span>Guest network management</span></li>
+          <h3 class="text-base font-bold text-slate-950 mb-1">Wi-Fi Systems</h3>
+          <p class="text-xs text-slate-500 mb-3">High-Density Mesh Roaming</p>
+          <ul class="text-xs text-slate-600 space-y-1.5">
+            <li>• Zero Dead Zone Coverage</li>
+            <li>• Indoor & Outdoor Access Points</li>
+            <li>• Captive Guest Portals</li>
           </ul>
         </div>
-        <div class="pt-6 mt-6 border-t border-slate-100">
-          <a href="services.html#wifi" class="text-xs font-bold text-[#007b5e] hover:underline flex items-center gap-1">
-            Explore Wi-Fi Systems →
-          </a>
+        <div class="pt-4 mt-4 border-t border-slate-100">
+          <a href="services.html#wifi" class="text-xs font-bold text-[#007b5e] hover:underline flex items-center gap-1">Learn More →</a>
         </div>
       </div>
 
-      <!-- Service 3: CCTV & Security -->
-      <div class="bg-white rounded-xl border border-slate-200 p-6 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+      <!-- Card 3 -->
+      <div class="p-6 rounded-2xl bg-white border border-slate-200 shadow-xs hover:border-[#0284c7] transition-all flex flex-col justify-between">
         <div>
-          <div class="w-12 h-12 rounded-xl bg-blue-50 border border-blue-100 text-[#0284c7] flex items-center justify-center mb-4">
-            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"/>
-            </svg>
+          <div class="w-11 h-11 rounded-xl bg-blue-50 border border-blue-100 text-[#0284c7] flex items-center justify-center mb-4">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
           </div>
-          <h3 class="text-lg font-bold text-slate-950 mb-2">CCTV & Security</h3>
-          <ul class="text-xs text-slate-600 space-y-2 mt-4">
-            <li class="flex items-start gap-2">• <span>Hikvision & Dahua hardware</span></li>
-            <li class="flex items-start gap-2">• <span>IP & analog surveillance cameras</span></li>
-            <li class="flex items-start gap-2">• <span>Encrypted mobile remote monitoring</span></li>
-            <li class="flex items-start gap-2">• <span>NVR RAID storage & configuration</span></li>
+          <h3 class="text-base font-bold text-slate-950 mb-1">CCTV & Surveillance</h3>
+          <p class="text-xs text-slate-500 mb-3">Hikvision & Dahua Deployments</p>
+          <ul class="text-xs text-slate-600 space-y-1.5">
+            <li>• HD IP & Night Vision Cameras</li>
+            <li>• Remote Phone Live View</li>
+            <li>• NVR RAID Storage Setup</li>
           </ul>
         </div>
-        <div class="pt-6 mt-6 border-t border-slate-100">
-          <a href="services.html#cctv" class="text-xs font-bold text-[#0284c7] hover:underline flex items-center gap-1">
-            Explore CCTV Solutions →
-          </a>
+        <div class="pt-4 mt-4 border-t border-slate-100">
+          <a href="services.html#cctv" class="text-xs font-bold text-[#0284c7] hover:underline flex items-center gap-1">Learn More →</a>
         </div>
       </div>
 
-      <!-- Service 4: Managed IT -->
-      <div class="bg-white rounded-xl border border-slate-200 p-6 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+      <!-- Card 4 -->
+      <div class="p-6 rounded-2xl bg-white border border-slate-200 shadow-xs hover:border-[#007b5e] transition-all flex flex-col justify-between">
         <div>
-          <div class="w-12 h-12 rounded-xl bg-emerald-50 border border-emerald-100 text-[#007b5e] flex items-center justify-center mb-4">
-            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
-            </svg>
+          <div class="w-11 h-11 rounded-xl bg-emerald-50 border border-emerald-100 text-[#007b5e] flex items-center justify-center mb-4">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
           </div>
-          <h3 class="text-lg font-bold text-slate-950 mb-2">Managed IT Services</h3>
-          <ul class="text-xs text-slate-600 space-y-2 mt-4">
-            <li class="flex items-start gap-2">• <span>24/7 network & device monitoring</span></li>
-            <li class="flex items-start gap-2">• <span>Preventative maintenance checks</span></li>
-            <li class="flex items-start gap-2">• <span>Automated backup & disaster recovery</span></li>
-            <li class="flex items-start gap-2">• <span>Fast remote helpdesk & SLA dispatch</span></li>
+          <h3 class="text-base font-bold text-slate-950 mb-1">Managed IT Support</h3>
+          <p class="text-xs text-slate-500 mb-3">Predictable Monthly Operations</p>
+          <ul class="text-xs text-slate-600 space-y-1.5">
+            <li>• Proactive 24/7 Health Monitoring</li>
+            <li>• Fast Helpdesk & Onsite Visits</li>
+            <li>• Automated Data Backups</li>
           </ul>
         </div>
-        <div class="pt-6 mt-6 border-t border-slate-100">
-          <a href="services.html#managed" class="text-xs font-bold text-[#007b5e] hover:underline flex items-center gap-1">
-            Explore Managed IT →
-          </a>
+        <div class="pt-4 mt-4 border-t border-slate-100">
+          <a href="services.html#managed" class="text-xs font-bold text-[#007b5e] hover:underline flex items-center gap-1">Learn More →</a>
         </div>
       </div>
 
     </div>
   </section>
 
-  <!-- ================= PRICING SECTION ================= -->
-  <section id="packages" class="py-20 bg-white border-y border-slate-200">
-    <div class="max-w-7xl mx-auto px-6">
-      <div class="text-center max-w-2xl mx-auto mb-16">
-        <span class="text-xs font-bold uppercase tracking-wider text-[#0284c7]">Transparent Pricing</span>
-        <h2 class="text-3xl font-extrabold text-slate-950 mt-1">IT Solutions & Package Pricing</h2>
-        <p class="text-slate-600 text-sm mt-3">Tailored packages for home offices, growing businesses, and commercial spaces.</p>
+  <!-- ================= PRICING PACKAGES (EXACT FLYER RATES) ================= -->
+  <section id="packages" class="py-16 sm:py-20 bg-white border-y border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="text-xs font-bold uppercase tracking-wider text-[#0284c7]">Transparent Estimates</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-950 mt-1">IT Solutions & Package Pricing</h2>
+        <p class="text-slate-500 text-xs sm:text-sm mt-2">Clear pricing models for home offices, commercial workspaces, and business environments.</p>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch">
@@ -284,139 +300,134 @@
             <div class="text-center my-3">
               <span class="text-2xl sm:text-3xl font-black text-[#0284c7]">From R1500</span>
             </div>
-            <p class="text-[11px] text-slate-500 text-center bg-slate-50 py-1.5 px-2 rounded-md mb-4 border border-slate-100">
-              Includes: Small: R1500–R2500 | Medium: R2500–R4000 | Large: R4000–R8000+
+            <p class="text-[11px] text-slate-500 text-center bg-slate-50 py-1.5 px-2 rounded-lg mb-4 border border-slate-100">
+              Small: R1500–R2500 | Medium: R2500–R4000 | Large: R4000+
             </p>
             <p class="text-xs text-slate-600 mb-4 text-center">
-              Eliminate dead zones and improve signal across your entire business.
+              Eliminate dead zones and improve wireless speed across your entire facility.
             </p>
-            <ul class="space-y-2.5 text-xs text-slate-700 pt-2 border-t border-slate-100">
-              <li class="flex items-center gap-2">✓ Full coverage with no dead zones</li>
+            <ul class="space-y-2 text-xs text-slate-700 pt-3 border-t border-slate-100">
+              <li class="flex items-center gap-2">✓ Full coverage with zero dead zones</li>
               <li class="flex items-center gap-2">✓ Strong, consistent signal throughout</li>
-              <li class="flex items-center gap-2">✓ Designed for multiple concurrent users</li>
+              <li class="flex items-center gap-2">✓ Designed for multiple active users</li>
               <li class="flex items-center gap-2 text-slate-500 text-[11px]">+ Guest access & speed optimization</li>
             </ul>
           </div>
-          <a href="https://wa.me/27672033731?text=Hi%20BenTechHub,%20I'm%20interested%20in%20WiFi%20Coverage%20Solutions" target="_blank" class="mt-6 w-full py-2.5 rounded-lg bg-[#0284c7] hover:bg-[#0369a1] text-white text-xs font-semibold text-center flex items-center justify-center gap-2 transition-colors">
-            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/></svg>
-            Get Started
+          <a href="https://wa.me/27672033731?text=Hi%20BenTechHub,%20I'm%20interested%20in%20WiFi%20Coverage%20Solutions" target="_blank" class="mt-6 w-full py-2.5 rounded-xl bg-[#0284c7] hover:bg-[#0369a1] text-white text-xs font-bold text-center flex items-center justify-center gap-1.5 transition-colors">
+            Get Started via WhatsApp
           </a>
         </div>
 
         <!-- Package 2: Network Performance Fix -->
-        <div class="rounded-2xl bg-white border border-slate-200 p-6 flex flex-col justify-between shadow-sm hover:border-[#0284c7] transition-colors">
+        <div class="rounded-2xl bg-white border border-slate-200 p-6 flex flex-col justify-between shadow-xs hover:border-[#0284c7] transition-colors">
           <div>
             <h3 class="text-lg font-bold text-slate-900 text-center">Network Performance Fix</h3>
             <div class="text-center my-3">
               <span class="text-2xl sm:text-3xl font-black text-[#0284c7]">From R500</span>
             </div>
-            <p class="text-[11px] text-slate-500 text-center bg-slate-50 py-1.5 px-2 rounded-md mb-4 border border-slate-100">
-              Includes: Basic: R500–R900 | Advanced: R1000–R2000+
+            <p class="text-[11px] text-slate-500 text-center bg-slate-50 py-1.5 px-2 rounded-lg mb-4 border border-slate-100">
+              Basic: R500–R900 | Advanced: R1000–R2000+
             </p>
             <p class="text-xs text-slate-600 mb-4 text-center">
-              Fix slow internet, unstable connections, and poor network performance.
+              Fix slow internet speeds, unstable disconnections, and overloaded routers.
             </p>
-            <ul class="space-y-2.5 text-xs text-slate-700 pt-2 border-t border-slate-100">
-              <li class="flex items-center gap-2">✓ Fix slow speeds & disconnections</li>
-              <li class="flex items-center gap-2">✓ Identify bad configurations & overload</li>
-              <li class="flex items-center gap-2">✓ Optimize entire network flow & stability</li>
-              <li class="flex items-center gap-2 text-slate-500 text-[11px]">+ Latency reduction & DNS fixes</li>
+            <ul class="space-y-2 text-xs text-slate-700 pt-3 border-t border-slate-100">
+              <li class="flex items-center gap-2">✓ Fix slow speeds & dropped connections</li>
+              <li class="flex items-center gap-2">✓ Resolve bad configs & overloaded switches</li>
+              <li class="flex items-center gap-2">✓ Optimize latency and DNS stability</li>
+              <li class="flex items-center gap-2 text-slate-500 text-[11px]">+ Complete bandwidth flow check</li>
             </ul>
           </div>
-          <a href="https://wa.me/27672033731?text=Hi%20BenTechHub,%20I%20need%20a%20Network%20Performance%20Fix" target="_blank" class="mt-6 w-full py-2.5 rounded-lg bg-[#0284c7] hover:bg-[#0369a1] text-white text-xs font-semibold text-center flex items-center justify-center gap-2 transition-colors">
-            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/></svg>
-            Get Started
+          <a href="https://wa.me/27672033731?text=Hi%20BenTechHub,%20I%20need%20a%20Network%20Performance%20Fix" target="_blank" class="mt-6 w-full py-2.5 rounded-xl bg-[#0284c7] hover:bg-[#0369a1] text-white text-xs font-bold text-center flex items-center justify-center gap-1.5 transition-colors">
+            Get Started via WhatsApp
           </a>
         </div>
 
         <!-- Package 3: Managed IT Support -->
-        <div class="rounded-2xl bg-white border border-slate-200 p-6 flex flex-col justify-between shadow-sm hover:border-[#0284c7] transition-colors">
+        <div class="rounded-2xl bg-white border border-slate-200 p-6 flex flex-col justify-between shadow-xs hover:border-[#0284c7] transition-colors">
           <div>
             <h3 class="text-lg font-bold text-slate-900 text-center">Managed IT Support</h3>
             <div class="text-center my-3">
               <span class="text-2xl sm:text-3xl font-black text-[#0284c7]">From R999<span class="text-xs text-slate-500 font-normal">/mo</span></span>
             </div>
-            <p class="text-[11px] text-slate-500 text-center bg-slate-50 py-1.5 px-2 rounded-md mb-4 border border-slate-100">
-              Includes: Basic: R999 | Standard: R1500–R2500 | Premium: R3000–R6000+
+            <p class="text-[11px] text-slate-500 text-center bg-slate-50 py-1.5 px-2 rounded-lg mb-4 border border-slate-100">
+              Basic: R999 | Standard: R1500–R2500 | Premium: R3000+
             </p>
             <p class="text-xs text-slate-600 mb-4 text-center">
-              Ongoing support, maintenance, and helpdesk for your business operations.
+              Ongoing helpdesk, monthly maintenance, and proactive device monitoring.
             </p>
-            <ul class="space-y-2.5 text-xs text-slate-700 pt-2 border-t border-slate-100">
-              <li class="flex items-center gap-2">✓ Monthly support & preventative maintenance</li>
-              <li class="flex items-center gap-2">✓ Ongoing monitoring & fast troubleshooting</li>
-              <li class="flex items-center gap-2">✓ Fast support when urgent issues arise</li>
-              <li class="flex items-center gap-2 text-slate-500 text-[11px]">+ Patch management & backup checks</li>
+            <ul class="space-y-2 text-xs text-slate-700 pt-3 border-t border-slate-100">
+              <li class="flex items-center gap-2">✓ Monthly support & health reviews</li>
+              <li class="flex items-center gap-2">✓ Proactive troubleshooting & alerts</li>
+              <li class="flex items-center gap-2">✓ Fast response for critical outages</li>
+              <li class="flex items-center gap-2 text-slate-500 text-[11px]">+ Backup & software patch review</li>
             </ul>
           </div>
-          <a href="https://wa.me/27672033731?text=Hi%20BenTechHub,%20I'm%20inquiring%20about%20Managed%20IT%20Support" target="_blank" class="mt-6 w-full py-2.5 rounded-lg bg-[#0284c7] hover:bg-[#0369a1] text-white text-xs font-semibold text-center flex items-center justify-center gap-2 transition-colors">
-            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/></svg>
-            Get Started
+          <a href="https://wa.me/27672033731?text=Hi%20BenTechHub,%20I'm%20inquiring%20about%20Managed%20IT%20Support" target="_blank" class="mt-6 w-full py-2.5 rounded-xl bg-[#0284c7] hover:bg-[#0369a1] text-white text-xs font-bold text-center flex items-center justify-center gap-1.5 transition-colors">
+            Get Started via WhatsApp
           </a>
         </div>
 
         <!-- Package 4: Business Network Setup -->
-        <div class="rounded-2xl bg-white border border-slate-200 p-6 flex flex-col justify-between shadow-sm hover:border-[#0284c7] transition-colors">
+        <div class="rounded-2xl bg-white border border-slate-200 p-6 flex flex-col justify-between shadow-xs hover:border-[#0284c7] transition-colors">
           <div>
             <h3 class="text-lg font-bold text-slate-900 text-center">Business Network Setup</h3>
             <div class="text-center my-3">
               <span class="text-2xl sm:text-3xl font-black text-[#0284c7]">From R3000</span>
             </div>
-            <p class="text-[11px] text-slate-500 text-center bg-slate-50 py-1.5 px-2 rounded-md mb-4 border border-slate-100">
-              Includes: Basic: R3000–R5000 | Advanced: R5000–R10,000+ | Custom: Quoted
+            <p class="text-[11px] text-slate-500 text-center bg-slate-50 py-1.5 px-2 rounded-lg mb-4 border border-slate-100">
+              Basic: R3000–R5000 | Advanced: R5000–R10,000+
             </p>
             <p class="text-xs text-slate-600 mb-4 text-center">
-              Professional network installation for offices and business environments.
+              Complete structured network installation for offices, clinics, and warehouses.
             </p>
-            <ul class="space-y-2.5 text-xs text-slate-700 pt-2 border-t border-slate-100">
-              <li class="flex items-center gap-2">✓ Office & warehouse network installations</li>
-              <li class="flex items-center gap-2">✓ Structured, tidy, and scalable systems</li>
-              <li class="flex items-center gap-2">✓ Router, switch & access point installation</li>
-              <li class="flex items-center gap-2 text-slate-500 text-[11px]">+ VLAN segmentation & security</li>
+            <ul class="space-y-2 text-xs text-slate-700 pt-3 border-t border-slate-100">
+              <li class="flex items-center gap-2">✓ Commercial office & warehouse cabling</li>
+              <li class="flex items-center gap-2">✓ Neat patch rack & switch installations</li>
+              <li class="flex items-center gap-2">✓ Access point mounting & configuration</li>
+              <li class="flex items-center gap-2 text-slate-500 text-[11px]">+ VLAN isolation for staff & guests</li>
             </ul>
           </div>
-          <a href="https://wa.me/27672033731?text=Hi%20BenTechHub,%20I%20need%20a%20Business%20Network%20Setup" target="_blank" class="mt-6 w-full py-2.5 rounded-lg bg-[#0284c7] hover:bg-[#0369a1] text-white text-xs font-semibold text-center flex items-center justify-center gap-2 transition-colors">
-            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/></svg>
-            Get Started
+          <a href="https://wa.me/27672033731?text=Hi%20BenTechHub,%20I%20need%20a%20Business%20Network%20Setup" target="_blank" class="mt-6 w-full py-2.5 rounded-xl bg-[#0284c7] hover:bg-[#0369a1] text-white text-xs font-bold text-center flex items-center justify-center gap-1.5 transition-colors">
+            Get Started via WhatsApp
           </a>
         </div>
 
         <!-- Package 5: Business Continuity -->
-        <div class="rounded-2xl bg-white border border-slate-200 p-6 flex flex-col justify-between shadow-sm hover:border-[#0284c7] transition-colors">
+        <div class="rounded-2xl bg-white border border-slate-200 p-6 flex flex-col justify-between shadow-xs hover:border-[#0284c7] transition-colors">
           <div>
             <h3 class="text-lg font-bold text-slate-900 text-center">Business Continuity</h3>
             <div class="text-center my-3">
               <span class="text-2xl sm:text-3xl font-black text-[#0284c7]">From R800</span>
             </div>
-            <p class="text-[11px] text-slate-500 text-center bg-slate-50 py-1.5 px-2 rounded-md mb-4 border border-slate-100">
-              Includes: UPS: R800–R2000 | LTE: R1500–R3500 | Failover: R3000–R6000+
+            <p class="text-[11px] text-slate-500 text-center bg-slate-50 py-1.5 px-2 rounded-lg mb-4 border border-slate-100">
+              UPS: R800–R2000 | LTE: R1500–R3500 | Failover: R3000+
             </p>
             <p class="text-xs text-slate-600 mb-4 text-center">
-              Keep your business online and connected during power outages and loadshedding.
+              Keep POS systems and internet active during loadshedding and power outages.
             </p>
-            <ul class="space-y-2.5 text-xs text-slate-700 pt-2 border-t border-slate-100">
+            <ul class="space-y-2 text-xs text-slate-700 pt-3 border-t border-slate-100">
               <li class="flex items-center gap-2">✓ Router + ONT mini-UPS power backups</li>
-              <li class="flex items-center gap-2">✓ LTE backup internet failover setup</li>
-              <li class="flex items-center gap-2">✓ Automatic internet failover switching</li>
+              <li class="flex items-center gap-2">✓ LTE automatic failover internet setup</li>
+              <li class="flex items-center gap-2">✓ Zero downtime for card machines & POS</li>
               <li class="flex items-center gap-2 text-slate-500 text-[11px]">+ Surge protection for critical gear</li>
             </ul>
           </div>
-          <a href="https://wa.me/27672033731?text=Hi%20BenTechHub,%20I'm%20interested%20in%20Business%20Continuity%20Solutions" target="_blank" class="mt-6 w-full py-2.5 rounded-lg bg-[#0284c7] hover:bg-[#0369a1] text-white text-xs font-semibold text-center flex items-center justify-center gap-2 transition-colors">
-            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/></svg>
-            Get Started
+          <a href="https://wa.me/27672033731?text=Hi%20BenTechHub,%20I'm%20interested%20in%20Business%20Continuity" target="_blank" class="mt-6 w-full py-2.5 rounded-xl bg-[#0284c7] hover:bg-[#0369a1] text-white text-xs font-bold text-center flex items-center justify-center gap-1.5 transition-colors">
+            Get Started via WhatsApp
           </a>
         </div>
 
-        <!-- Custom Consultation Box -->
-        <div class="rounded-2xl bg-gradient-to-br from-slate-900 to-slate-800 p-6 text-white flex flex-col justify-between shadow-sm">
+        <!-- Custom Technical Consultation -->
+        <div class="rounded-2xl bg-[#0b1329] p-6 text-white flex flex-col justify-between shadow-md">
           <div>
-            <span class="text-xs font-semibold text-emerald-400 uppercase tracking-wide">Custom Project?</span>
-            <h3 class="text-xl font-bold mt-1">Talk to a Technical Specialist</h3>
-            <p class="text-xs text-slate-300 mt-3 leading-relaxed">
-              Have unique multi-site requirements, specialized CCTV layouts, or large-scale fiber deployments? We provide customized site evaluations and proposals.
+            <span class="text-[11px] font-bold text-emerald-400 uppercase tracking-wide">Custom Project?</span>
+            <h3 class="text-lg font-bold mt-1 text-white">Technical Consultation</h3>
+            <p class="text-xs text-slate-300 mt-2 leading-relaxed">
+              Need multi-floor structured fiber, enterprise CCTV NVR storage, or custom SLA retainers? We provide on-site technical evaluations.
             </p>
           </div>
-          <a href="contact.html" class="mt-6 w-full py-2.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-semibold text-center block transition-colors">
+          <a href="contact.html" class="mt-6 w-full py-2.5 rounded-xl bg-[#007b5e] hover:bg-[#00684f] text-white text-xs font-bold text-center block transition-colors shadow-xs">
             Book Site Consultation
           </a>
         </div>
@@ -425,60 +436,49 @@
     </div>
   </section>
 
-  <!-- Global Footer -->
-<footer class="bg-[#0f172a] text-slate-400 py-12 border-t border-slate-800 text-sm">
-  <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-8">
-    
-    <!-- Brand Title -->
-    <div>
-      <a href="index.html" class="inline-block text-xl font-bold tracking-tight text-white">
-        BenTech<span class="text-[#0284c7]">Hub</span>
-      </a>
-      <p class="mt-2 text-xs text-slate-400 leading-relaxed">
-        Professional Network, Security and IT Solutions for Homes, SMEs and Enterprises.
-      </p>
-      <div class="mt-4 inline-block bg-slate-800 border border-slate-700 px-2.5 py-1 rounded text-xs text-emerald-400 font-medium">
-        Level 1 B-BBEE Contributor
+  <!-- ================= GLOBAL FOOTER ================= -->
+  <footer class="bg-[#0b1329] text-slate-400 py-12 border-t border-slate-800 text-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 grid grid-cols-1 md:grid-cols-4 gap-8">
+      <div>
+        <a href="index.html" class="inline-block text-xl font-bold tracking-tight text-white">
+          BenTech<span class="text-[#0284c7]">Hub</span>
+        </a>
+        <p class="mt-2 text-xs text-slate-400 leading-relaxed">Professional Network, Security and IT Solutions for Homes, SMEs and Enterprises.</p>
+        <div class="mt-4 inline-block bg-slate-800 border border-slate-700 px-2.5 py-1 rounded text-xs text-emerald-400 font-medium">
+          Level 1 B-BBEE Contributor
+        </div>
+      </div>
+      <div>
+        <h4 class="text-white font-semibold mb-3">Solutions</h4>
+        <ul class="space-y-2 text-xs">
+          <li><a href="services.html#network" class="hover:text-white transition-colors">Network Infrastructure</a></li>
+          <li><a href="services.html#wifi" class="hover:text-white transition-colors">Wi-Fi Coverage</a></li>
+          <li><a href="services.html#cctv" class="hover:text-white transition-colors">CCTV & Security</a></li>
+          <li><a href="#packages" class="hover:text-white transition-colors">Managed IT Support</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-white font-semibold mb-3">Ecosystem</h4>
+        <ul class="space-y-2 text-xs">
+          <li><a href="academy.html" class="hover:text-white transition-colors">Cisco Certification Courses</a></li>
+          <li><a href="talent.html" class="hover:text-white transition-colors">Tech Talent Pool</a></li>
+          <li><a href="about.html" class="hover:text-white transition-colors">About & Leadership</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-white font-semibold mb-3">Direct Contact</h4>
+        <p class="text-xs">Gauteng, South Africa</p>
+        <a href="tel:+27672033731" class="block text-xs mt-2 text-slate-200 hover:text-white">+27 67 203 3731</a>
+        <a href="mailto:info@bentechhub.co.za" class="block text-xs text-slate-200 hover:text-white">info@bentechhub.co.za</a>
+        <a href="https://wa.me/27672033731" target="_blank" class="inline-flex items-center gap-2 mt-4 px-3.5 py-1.5 rounded-lg bg-[#007b5e] hover:bg-[#00684f] text-white text-xs font-semibold shadow-sm transition-colors">
+          WhatsApp Us
+        </a>
       </div>
     </div>
-
-    <!-- Solutions -->
-    <div>
-      <h4 class="text-white font-semibold mb-3">Solutions</h4>
-      <ul class="space-y-2 text-xs">
-        <li><a href="services.html#network" class="hover:text-white transition-colors">Network Infrastructure</a></li>
-        <li><a href="services.html#wifi" class="hover:text-white transition-colors">Wi-Fi Coverage</a></li>
-        <li><a href="services.html#cctv" class="hover:text-white transition-colors">CCTV & Security</a></li>
-        <li><a href="index.html#packages" class="hover:text-white transition-colors">Managed IT Support</a></li>
-      </ul>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 mt-12 pt-6 border-t border-slate-800 flex flex-col md:flex-row justify-between items-center text-xs text-slate-500">
+      <p>© 2026 BenTechHub (Pty) Ltd. Reg: K2026222882. All rights reserved.</p>
     </div>
-
-    <!-- Ecosystem -->
-    <div>
-      <h4 class="text-white font-semibold mb-3">Ecosystem</h4>
-      <ul class="space-y-2 text-xs">
-        <li><a href="academy.html" class="hover:text-white transition-colors">Cisco Certification Courses</a></li>
-        <li><a href="talent.html" class="hover:text-white transition-colors">Tech Talent Pool</a></li>
-        <li><a href="about.html" class="hover:text-white transition-colors">About & Leadership</a></li>
-      </ul>
-    </div>
-
-    <!-- Direct Contact -->
-    <div>
-      <h4 class="text-white font-semibold mb-3">Direct Contact</h4>
-      <p class="text-xs">Gauteng, South Africa</p>
-      <a href="tel:+27672033731" class="block text-xs mt-2 text-slate-200 hover:text-white">+27 67 203 3731</a>
-      <a href="mailto:info@bentechhub.co.za" class="block text-xs text-slate-200 hover:text-white">info@bentechhub.co.za</a>
-      <a href="https://wa.me/27672033731" target="_blank" class="inline-flex items-center gap-2 mt-4 px-3.5 py-1.5 rounded-lg bg-[#007b5e] hover:bg-[#00684f] text-white text-xs font-semibold shadow-sm transition-colors">
-        WhatsApp Us
-      </a>
-    </div>
-  </div>
-
-  <div class="max-w-7xl mx-auto px-6 mt-12 pt-6 border-t border-slate-800 flex flex-col md:flex-row justify-between items-center text-xs text-slate-500">
-    <p>© 2026 BenTechHub (Pty) Ltd. Reg: K2026222882. All rights reserved.</p>
-  </div>
-</footer>
+  </footer>
 
   <script>
     const menuBtn = document.getElementById('menu-btn');
