@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us | BenTechHub - Powering Smarter Businesses</title>
+  
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-[#0284c7] selection:text-white flex flex-col min-h-screen justify-between">
+
+  <!-- Top Utility Bar -->
+  <div class="bg-[#0f172a] text-slate-300 text-xs py-2.5 px-6 border-b border-slate-800">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+      <div class="flex items-center gap-4">
+        <span class="bg-emerald-600/30 text-emerald-400 font-semibold px-2 py-0.5 rounded text-[11px]">Level 1 B-BBEE</span>
+        <span class="hidden sm:inline text-slate-600">|</span>
+        <span class="hidden sm:inline text-slate-400">On-site Support Across Gauteng & Remote Nationwide</span>
+      </div>
+      <div class="flex items-center gap-4 font-medium text-slate-200">
+        <a href="tel:+27672033731" class="hover:text-white transition-colors">+27 67 203 3731</a>
+        <span class="text-slate-600">|</span>
+        <a href="mailto:info@bentechhub.co.za" class="hover:text-white transition-colors">info@bentechhub.co.za</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="sticky top-0 z-50 bg-white border-b border-slate-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3">
+        <img src="assets/logo.png" alt="BenTechHub Logo" class="h-11 w-auto object-contain" />
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
+        <a href="index.html" class="hover:text-slate-950 transition-colors pb-1">Home</a>
+        <a href="about.html" class="text-[#0284c7] font-semibold border-b-2 border-[#0284c7] pb-1">About Us</a>
+        <a href="services.html" class="hover:text-slate-950 transition-colors pb-1">Services</a>
+        <a href="academy.html" class="hover:text-slate-950 transition-colors pb-1">Academy</a>
+        <a href="talent.html" class="hover:text-slate-950 transition-colors pb-1">Talent</a>
+        <a href="contact.html" class="hover:text-slate-950 transition-colors pb-1">Contact</a>
+      </nav>
+
+      <div class="hidden md:flex items-center">
+        <a href="contact.html" class="px-5 py-2.5 rounded-lg bg-[#007b5e] hover:bg-[#00684f] text-white text-sm font-semibold transition-all shadow-sm">
+          Request Assessment
+        </a>
+      </div>
+
+      <button id="menu-btn" class="md:hidden text-slate-700 hover:text-slate-950 focus:outline-none">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+      </button>
+    </div>
+
+    <!-- Mobile Dropdown -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-6 py-4 space-y-3">
+      <a href="index.html" class="block text-slate-700 hover:text-slate-950">Home</a>
+      <a href="about.html" class="block text-[#0284c7] font-semibold">About Us</a>
+      <a href="services.html" class="block text-slate-700 hover:text-slate-950">Services</a>
+      <a href="academy.html" class="block text-slate-700 hover:text-slate-950">Academy</a>
+      <a href="talent.html" class="block text-slate-700 hover:text-slate-950">Talent</a>
+      <a href="contact.html" class="block text-slate-700 hover:text-slate-950">Contact</a>
+      <a href="contact.html" class="block w-full text-center py-2.5 rounded-lg bg-[#007b5e] text-white font-semibold mt-2">Request Assessment</a>
+    </div>
+  </header>
+
+  <!-- About Header -->
+  <section class="bg-white py-16 sm:py-20 border-b border-slate-200">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <span class="text-xs font-bold uppercase tracking-wider text-[#0284c7]">Who We Are</span>
+      <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-950 mt-2 tracking-tight">
+        Empowering Businesses Through Dependable Technology
+      </h1>
+      <p class="text-slate-600 text-base sm:text-lg mt-4 leading-relaxed max-w-3xl mx-auto">
+        BenTechHub is a dedicated technology solutions partner providing enterprise networking, physical infrastructure deployment, and technical skills development across South Africa.
+      </p>
+      
+      <div class="mt-8 flex flex-wrap justify-center gap-3 text-xs text-slate-600">
+        <span class="px-3.5 py-1.5 bg-slate-100 rounded-md font-medium border border-slate-200">Founded by <strong>Benediction Matlou</strong></span>
+        <span class="px-3.5 py-1.5 bg-emerald-50 text-emerald-800 border border-emerald-200 rounded-md font-medium">Level 1 B-BBEE Contributor</span>
+        <span class="px-3.5 py-1.5 bg-slate-100 rounded-md font-medium border border-slate-200">Reg: K2026222882 (Pty) Ltd</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mission & Vision Cards (Redesigned with Technical Vectors) -->
+  <section class="py-16 max-w-7xl mx-auto px-6">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+      
+      <!-- Mission Card -->
+      <div class="bg-white p-8 sm:p-10 rounded-2xl border border-slate-200 shadow-sm flex flex-col justify-between hover:border-slate-300 transition-colors">
+        <div>
+          <div class="w-12 h-12 rounded-xl bg-blue-50 border border-blue-100 text-[#0284c7] flex items-center justify-center mb-6">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+            </svg>
+          </div>
+          <span class="text-xs font-bold uppercase tracking-wider text-[#0284c7] block mb-1">Our Purpose</span>
+          <h2 class="text-2xl font-bold text-slate-950 mb-3">Our Mission</h2>
+          <p class="text-slate-600 text-sm leading-relaxed">
+            To deliver reliable, secure, and innovative technology solutions that empower businesses to maintain continuous uptime and safeguard critical operational assets, while providing emerging technicians with rigorous, practical digital skills.
+          </p>
+        </div>
+      </div>
+
+      <!-- Vision Card -->
+      <div class="bg-white p-8 sm:p-10 rounded-2xl border border-slate-200 shadow-sm flex flex-col justify-between hover:border-slate-300 transition-colors">
+        <div>
+          <div class="w-12 h-12 rounded-xl bg-emerald-50 border border-emerald-100 text-[#007b5e] flex items-center justify-center mb-6">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+            </svg>
+          </div>
+          <span class="text-xs font-bold uppercase tracking-wider text-[#007b5e] block mb-1">Our Horizon</span>
+          <h2 class="text-2xl font-bold text-slate-950 mb-3">Our Vision</h2>
+          <p class="text-slate-600 text-sm leading-relaxed">
+            To be a leading technology hub in Africa, accelerating organizational digital transformation and creating sustainable employment pathways for certified network engineers and cybersecurity specialists.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Core Values (Clean Structured Layout with Vector Badges) -->
+  <section class="py-16 bg-white border-y border-slate-200">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="text-xs font-bold uppercase tracking-wider text-[#0284c7]">Guiding Principles</span>
+        <h2 class="text-3xl font-extrabold text-slate-950 mt-1">Our Core Values</h2>
+        <p class="text-slate-500 text-xs mt-2">The operational standard behind every cable termination, system deployment, and support ticket.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        
+        <!-- Innovation -->
+        <div class="p-8 rounded-2xl bg-slate-50 border border-slate-200 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-blue-100/70 border border-blue-200/60 text-[#0284c7] flex items-center justify-center mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+              </svg>
+            </div>
+            <h3 class="font-bold text-slate-950 text-lg mb-2">Innovation</h3>
+            <p class="text-xs text-slate-600 leading-relaxed">
+              Engineering modern network topologies, implementing smart CCTV surveillance telemetry, and integrating resilient automation workflows tailored to practical commercial demands.
+            </p>
+          </div>
+        </div>
+
+        <!-- Empowerment -->
+        <div class="p-8 rounded-2xl bg-slate-50 border border-slate-200 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-emerald-100/70 border border-emerald-200/60 text-[#007b5e] flex items-center justify-center mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/>
+              </svg>
+            </div>
+            <h3 class="font-bold text-slate-950 text-lg mb-2">Empowerment</h3>
+            <p class="text-xs text-slate-600 leading-relaxed">
+              Fostering technical capacity in South Africa by mentoring aspiring IT professionals and bridging the divide between academic theory and physical, on-site engineering.
+            </p>
+          </div>
+        </div>
+
+        <!-- Excellence -->
+        <div class="p-8 rounded-2xl bg-slate-50 border border-slate-200 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-sky-100/70 border border-sky-200/60 text-[#0284c7] flex items-center justify-center mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138z"/>
+              </svg>
+            </div>
+            <h3 class="font-bold text-slate-950 text-lg mb-2">Excellence</h3>
+            <p class="text-xs text-slate-600 leading-relaxed">
+              Upholding strict SLA response benchmarks, verified neat cabling practices, and vendor-neutral hardware recommendations that prioritize long-term durability over shortcuts.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Strategic Partnership -->
+  <section class="py-16 max-w-7xl mx-auto px-6">
+    <div class="p-8 sm:p-10 rounded-2xl bg-white border border-slate-200 shadow-sm max-w-3xl mx-auto">
+      <div class="flex items-center gap-2 mb-3">
+        <span class="w-2 h-2 rounded-full bg-emerald-600"></span>
+        <span class="text-xs font-bold uppercase tracking-wider text-[#0284c7]">Global Ecosystem</span>
+      </div>
+      <h2 class="text-2xl font-bold text-slate-950">Strategic Support: NetDreamTeam Ltd (UK)</h2>
+      <p class="text-slate-600 text-sm mt-3 leading-relaxed">
+        BenTechHub collaborates internationally with the strategic enablement of <strong>NetDreamTeam Ltd (UK)</strong>. This partnership supports our academy track with official Cisco Networking Academy coursework, certification pathways, and international career mentorship.
+      </p>
+      <div class="mt-6">
+        <a href="academy.html" class="px-5 py-2.5 rounded-lg bg-[#007b5e] hover:bg-[#00684f] text-white text-xs font-semibold inline-block transition-colors">
+          View Cisco Academy Courses
+        </a>
+      </div>
+    </div>
+  </section>
+
+ <!-- Global Footer -->
+<footer class="bg-[#0f172a] text-slate-400 py-12 border-t border-slate-800 text-sm">
+  <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-8">
+    
+    <!-- Brand Title -->
+    <div>
+      <a href="index.html" class="inline-block text-xl font-bold tracking-tight text-white">
+        BenTech<span class="text-[#0284c7]">Hub</span>
+      </a>
+      <p class="mt-2 text-xs text-slate-400 leading-relaxed">
+        Professional Network, Security and IT Solutions for Homes, SMEs and Enterprises.
+      </p>
+      <div class="mt-4 inline-block bg-slate-800 border border-slate-700 px-2.5 py-1 rounded text-xs text-emerald-400 font-medium">
+        Level 1 B-BBEE Contributor
+      </div>
+    </div>
+
+    <!-- Solutions -->
+    <div>
+      <h4 class="text-white font-semibold mb-3">Solutions</h4>
+      <ul class="space-y-2 text-xs">
+        <li><a href="services.html#network" class="hover:text-white transition-colors">Network Infrastructure</a></li>
+        <li><a href="services.html#wifi" class="hover:text-white transition-colors">Wi-Fi Coverage</a></li>
+        <li><a href="services.html#cctv" class="hover:text-white transition-colors">CCTV & Security</a></li>
+        <li><a href="index.html#packages" class="hover:text-white transition-colors">Managed IT Support</a></li>
+      </ul>
+    </div>
+
+    <!-- Ecosystem -->
+    <div>
+      <h4 class="text-white font-semibold mb-3">Ecosystem</h4>
+      <ul class="space-y-2 text-xs">
+        <li><a href="academy.html" class="hover:text-white transition-colors">Cisco Certification Courses</a></li>
+        <li><a href="talent.html" class="hover:text-white transition-colors">Tech Talent Pool</a></li>
+        <li><a href="about.html" class="hover:text-white transition-colors">About & Leadership</a></li>
+      </ul>
+    </div>
+
+    <!-- Direct Contact -->
+    <div>
+      <h4 class="text-white font-semibold mb-3">Direct Contact</h4>
+      <p class="text-xs">Gauteng, South Africa</p>
+      <a href="tel:+27672033731" class="block text-xs mt-2 text-slate-200 hover:text-white">+27 67 203 3731</a>
+      <a href="mailto:info@bentechhub.co.za" class="block text-xs text-slate-200 hover:text-white">info@bentechhub.co.za</a>
+      <a href="https://wa.me/27672033731" target="_blank" class="inline-flex items-center gap-2 mt-4 px-3.5 py-1.5 rounded-lg bg-[#007b5e] hover:bg-[#00684f] text-white text-xs font-semibold shadow-sm transition-colors">
+        WhatsApp Us
+      </a>
+    </div>
+  </div>
+
+  <div class="max-w-7xl mx-auto px-6 mt-12 pt-6 border-t border-slate-800 flex flex-col md:flex-row justify-between items-center text-xs text-slate-500">
+    <p>© 2026 BenTechHub (Pty) Ltd. Reg: K2026222882. All rights reserved.</p>
+  </div>
+</footer>
+
+  <script>
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    if (menuBtn && mobileMenu) {
+      menuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+    }
+  </script>
+</body>
+</html>

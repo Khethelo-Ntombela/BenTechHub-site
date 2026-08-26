@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cisco Academy & Training | BenTechHub</title>
+  
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-[#0284c7] selection:text-white">
+
+  <!-- Top Utility Bar -->
+  <div class="bg-[#0f172a] text-slate-300 text-xs py-2.5 px-6 border-b border-slate-800">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+      <div class="flex items-center gap-4">
+        <span class="bg-emerald-600/30 text-emerald-400 font-semibold px-2 py-0.5 rounded text-[11px]">Level 1 B-BBEE</span>
+        <span class="hidden sm:inline text-slate-600">|</span>
+        <span class="hidden sm:inline text-slate-400">On-site Support Across Gauteng & Remote Nationwide</span>
+      </div>
+      <div class="flex items-center gap-4 font-medium text-slate-200">
+        <a href="tel:+27672033731" class="hover:text-white transition-colors">+27 67 203 3731</a>
+        <span class="text-slate-600">|</span>
+        <a href="mailto:info@bentechhub.co.za" class="hover:text-white transition-colors">info@bentechhub.co.za</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="sticky top-0 z-50 bg-white border-b border-slate-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3">
+        <img src="assets/logo.png" alt="BenTechHub Logo" class="h-11 w-auto object-contain" />
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
+        <a href="index.html" class="hover:text-slate-950 transition-colors pb-1">Home</a>
+        <a href="about.html" class="hover:text-slate-950 transition-colors pb-1">About Us</a>
+        <a href="services.html" class="hover:text-slate-950 transition-colors pb-1">Services</a>
+        <a href="academy.html" class="text-[#0284c7] font-semibold border-b-2 border-[#0284c7] pb-1">Academy</a>
+        <a href="talent.html" class="hover:text-slate-950 transition-colors pb-1">Talent</a>
+        <a href="contact.html" class="hover:text-slate-950 transition-colors pb-1">Contact</a>
+      </nav>
+
+      <div class="hidden md:flex items-center">
+        <a href="contact.html" class="px-5 py-2.5 rounded-lg bg-[#007b5e] hover:bg-[#00684f] text-white text-sm font-semibold transition-all shadow-sm">
+          Request Assessment
+        </a>
+      </div>
+
+      <button id="menu-btn" class="md:hidden text-slate-700 hover:text-slate-950 focus:outline-none">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+      </button>
+    </div>
+
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-6 py-4 space-y-3">
+      <a href="index.html" class="block text-slate-700 hover:text-slate-950">Home</a>
+      <a href="about.html" class="block text-slate-700 hover:text-slate-950">About Us</a>
+      <a href="services.html" class="block text-slate-700 hover:text-slate-950">Services</a>
+      <a href="academy.html" class="block text-[#0284c7] font-semibold">Academy</a>
+      <a href="talent.html" class="block text-slate-700 hover:text-slate-950">Talent</a>
+      <a href="contact.html" class="block text-slate-700 hover:text-slate-950">Contact</a>
+      <a href="contact.html" class="block w-full text-center py-2.5 rounded-lg bg-[#007b5e] text-white font-semibold mt-2">Request Assessment</a>
+    </div>
+  </header>
+
+  <!-- Hero Header -->
+  <section class="bg-white py-16 sm:py-20 border-b border-slate-200 text-center">
+    <div class="max-w-4xl mx-auto px-6">
+      <span class="text-xs font-bold uppercase tracking-wider text-[#0284c7]">
+        Official Cisco Networking Academy Courses
+      </span>
+      <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-950 mt-2 tracking-tight">
+        Cisco Certification & IT Training
+      </h1>
+      <p class="text-slate-600 text-base max-w-2xl mx-auto mt-4 leading-relaxed">
+        Delivered via <strong>NetDreamTeam Ltd (UK)</strong> with personalized BenTechHub instructor support, hands-on lab guidance, and real-world certification preparation.
+      </p>
+    </div>
+  </section>
+
+  <!-- Course Roster -->
+  <section class="py-16 max-w-7xl mx-auto px-6">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      
+      <div class="p-6 rounded-2xl bg-white border border-slate-200 shadow-sm flex flex-col justify-between">
+        <div>
+          <div class="flex justify-between items-center mb-3">
+            <span class="text-xs font-bold text-emerald-800 bg-emerald-50 px-2.5 py-0.5 rounded">8 Weeks</span>
+            <span class="text-[11px] font-semibold text-slate-500 uppercase">Beginner</span>
+          </div>
+          <h3 class="text-lg font-bold text-slate-950 mb-1">Networking Basics</h3>
+          <p class="text-xs text-slate-600 leading-relaxed">Routers, switches, IP addressing, subnetting, and foundational network architecture.</p>
+        </div>
+        <a href="contact.html" class="mt-6 text-xs font-semibold text-[#0284c7] hover:underline block">Enroll / Inquire →</a>
+      </div>
+
+      <div class="p-6 rounded-2xl bg-white border border-slate-200 shadow-sm flex flex-col justify-between">
+        <div>
+          <div class="flex justify-between items-center mb-3">
+            <span class="text-xs font-bold text-emerald-800 bg-emerald-50 px-2.5 py-0.5 rounded">6 Weeks</span>
+            <span class="text-[11px] font-semibold text-slate-500 uppercase">Beginner</span>
+          </div>
+          <h3 class="text-lg font-bold text-slate-950 mb-1">Cybersecurity</h3>
+          <p class="text-xs text-slate-600 leading-relaxed">Threat mitigation, vulnerabilities, endpoint protection, and security defense tools.</p>
+        </div>
+        <a href="contact.html" class="mt-6 text-xs font-semibold text-[#0284c7] hover:underline block">Enroll / Inquire →</a>
+      </div>
+
+      <div class="p-6 rounded-2xl bg-white border border-slate-200 shadow-sm flex flex-col justify-between">
+        <div>
+          <div class="flex justify-between items-center mb-3">
+            <span class="text-xs font-bold text-emerald-800 bg-emerald-50 px-2.5 py-0.5 rounded">10 Weeks</span>
+            <span class="text-[11px] font-semibold text-slate-500 uppercase">Intermediate</span>
+          </div>
+          <h3 class="text-lg font-bold text-slate-950 mb-1">Programming</h3>
+          <p class="text-xs text-slate-600 leading-relaxed">Python and JavaScript scripting fundamentals for network automation and developer workflows.</p>
+        </div>
+        <a href="contact.html" class="mt-6 text-xs font-semibold text-[#0284c7] hover:underline block">Enroll / Inquire →</a>
+      </div>
+
+      <div class="p-6 rounded-2xl bg-white border border-slate-200 shadow-sm flex flex-col justify-between">
+        <div>
+          <div class="flex justify-between items-center mb-3">
+            <span class="text-xs font-bold text-emerald-800 bg-emerald-50 px-2.5 py-0.5 rounded">8 Weeks</span>
+            <span class="text-[11px] font-semibold text-slate-500 uppercase">Intermediate</span>
+          </div>
+          <h3 class="text-lg font-bold text-slate-950 mb-1">Cloud Fundamentals</h3>
+          <p class="text-xs text-slate-600 leading-relaxed">Core cloud infrastructure concepts, identity access management, AWS & Azure basics.</p>
+        </div>
+        <a href="contact.html" class="mt-6 text-xs font-semibold text-[#0284c7] hover:underline block">Enroll / Inquire →</a>
+      </div>
+
+      <div class="p-6 rounded-2xl bg-white border border-slate-200 shadow-sm flex flex-col justify-between">
+        <div>
+          <div class="flex justify-between items-center mb-3">
+            <span class="text-xs font-bold text-emerald-800 bg-emerald-50 px-2.5 py-0.5 rounded">12 Weeks</span>
+            <span class="text-[11px] font-semibold text-slate-500 uppercase">Advanced</span>
+          </div>
+          <h3 class="text-lg font-bold text-slate-950 mb-1">Network Security</h3>
+          <p class="text-xs text-slate-600 leading-relaxed">Enterprise firewalls, site-to-site VPNs, access control lists, and security policies.</p>
+        </div>
+        <a href="contact.html" class="mt-6 text-xs font-semibold text-[#0284c7] hover:underline block">Enroll / Inquire →</a>
+      </div>
+
+      <div class="p-6 rounded-2xl bg-white border border-slate-200 shadow-sm flex flex-col justify-between">
+        <div>
+          <div class="flex justify-between items-center mb-3">
+            <span class="text-xs font-bold text-emerald-800 bg-emerald-50 px-2.5 py-0.5 rounded">8 Weeks</span>
+            <span class="text-[11px] font-semibold text-slate-500 uppercase">Intermediate</span>
+          </div>
+          <h3 class="text-lg font-bold text-slate-950 mb-1">Databases</h3>
+          <p class="text-xs text-slate-600 leading-relaxed">Relational databases, SQL queries, data schema design, and administration principles.</p>
+        </div>
+        <a href="contact.html" class="mt-6 text-xs font-semibold text-[#0284c7] hover:underline block">Enroll / Inquire →</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Instructor Support Module -->
+  <section class="py-16 bg-white border-y border-slate-200">
+    <div class="max-w-3xl mx-auto px-6 text-center">
+      <div class="p-8 rounded-2xl bg-slate-50 border border-slate-200 shadow-sm space-y-4">
+        <span class="text-xs font-bold text-emerald-800 uppercase tracking-widest bg-emerald-100 px-3 py-1 rounded-full">
+          Mentorship & Tutoring
+        </span>
+        <h2 class="text-2xl font-bold text-slate-950">1-on-1 Instructor Support</h2>
+        <p class="text-slate-600 text-sm max-w-lg mx-auto">
+          Need direct help with Packet Tracer labs, Cisco assignments, or coursework review? Connect directly with our certified mentors.
+        </p>
+        <div class="py-2 text-2xl font-extrabold text-slate-950">
+          R200 – R500 <span class="text-xs text-slate-500 font-normal">/ session</span>
+        </div>
+        <div>
+          <a href="https://wa.me/27672033731?text=Hi%20BenTechHub,%20I%20need%20Instructor%20Support%20for%20Cisco%20Coursework" target="_blank" class="px-6 py-3 rounded-lg bg-[#007b5e] hover:bg-[#00684f] text-white font-semibold text-sm inline-block shadow-sm transition-colors">
+            Get Support on WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ <!-- Global Footer -->
+<footer class="bg-[#0f172a] text-slate-400 py-12 border-t border-slate-800 text-sm">
+  <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-8">
+    
+    <!-- Brand Title -->
+    <div>
+      <a href="index.html" class="inline-block text-xl font-bold tracking-tight text-white">
+        BenTech<span class="text-[#0284c7]">Hub</span>
+      </a>
+      <p class="mt-2 text-xs text-slate-400 leading-relaxed">
+        Professional Network, Security and IT Solutions for Homes, SMEs and Enterprises.
+      </p>
+      <div class="mt-4 inline-block bg-slate-800 border border-slate-700 px-2.5 py-1 rounded text-xs text-emerald-400 font-medium">
+        Level 1 B-BBEE Contributor
+      </div>
+    </div>
+
+    <!-- Solutions -->
+    <div>
+      <h4 class="text-white font-semibold mb-3">Solutions</h4>
+      <ul class="space-y-2 text-xs">
+        <li><a href="services.html#network" class="hover:text-white transition-colors">Network Infrastructure</a></li>
+        <li><a href="services.html#wifi" class="hover:text-white transition-colors">Wi-Fi Coverage</a></li>
+        <li><a href="services.html#cctv" class="hover:text-white transition-colors">CCTV & Security</a></li>
+        <li><a href="index.html#packages" class="hover:text-white transition-colors">Managed IT Support</a></li>
+      </ul>
+    </div>
+
+    <!-- Ecosystem -->
+    <div>
+      <h4 class="text-white font-semibold mb-3">Ecosystem</h4>
+      <ul class="space-y-2 text-xs">
+        <li><a href="academy.html" class="hover:text-white transition-colors">Cisco Certification Courses</a></li>
+        <li><a href="talent.html" class="hover:text-white transition-colors">Tech Talent Pool</a></li>
+        <li><a href="about.html" class="hover:text-white transition-colors">About & Leadership</a></li>
+      </ul>
+    </div>
+
+    <!-- Direct Contact -->
+    <div>
+      <h4 class="text-white font-semibold mb-3">Direct Contact</h4>
+      <p class="text-xs">Gauteng, South Africa</p>
+      <a href="tel:+27672033731" class="block text-xs mt-2 text-slate-200 hover:text-white">+27 67 203 3731</a>
+      <a href="mailto:info@bentechhub.co.za" class="block text-xs text-slate-200 hover:text-white">info@bentechhub.co.za</a>
+      <a href="https://wa.me/27672033731" target="_blank" class="inline-flex items-center gap-2 mt-4 px-3.5 py-1.5 rounded-lg bg-[#007b5e] hover:bg-[#00684f] text-white text-xs font-semibold shadow-sm transition-colors">
+        WhatsApp Us
+      </a>
+    </div>
+  </div>
+
+  <div class="max-w-7xl mx-auto px-6 mt-12 pt-6 border-t border-slate-800 flex flex-col md:flex-row justify-between items-center text-xs text-slate-500">
+    <p>© 2026 BenTechHub (Pty) Ltd. Reg: K2026222882. All rights reserved.</p>
+  </div>
+</footer>

@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact & Assessment | BenTechHub</title>
+  
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-[#0284c7] selection:text-white flex flex-col min-h-screen justify-between">
+
+  <!-- Top Utility Bar -->
+  <div class="bg-[#0f172a] text-slate-300 text-xs py-2 px-6 border-b border-slate-800">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+      <div class="flex items-center gap-3">
+        <span class="bg-emerald-600/30 text-emerald-400 font-medium px-2 py-0.5 rounded text-[11px]">Level 1 B-BBEE</span>
+        <span class="hidden sm:inline text-slate-600">|</span>
+        <span class="hidden sm:inline text-slate-400">Gauteng On-Site & Remote Support</span>
+      </div>
+      <div class="flex items-center gap-4 text-slate-300">
+        <a href="tel:+27672033731" class="hover:text-white transition-colors">+27 67 203 3731</a>
+        <span class="text-slate-600">|</span>
+        <a href="mailto:info@bentechhub.co.za" class="hover:text-white transition-colors">info@bentechhub.co.za</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="sticky top-0 z-50 bg-white border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-6 h-18 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3 py-3">
+        <img src="assets/logo.png" alt="BenTechHub Logo" class="h-9 w-auto object-contain" />
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-600">
+        <a href="index.html" class="hover:text-slate-950 transition-colors">Home</a>
+        <a href="about.html" class="hover:text-slate-950 transition-colors">About Us</a>
+        <a href="services.html" class="hover:text-slate-950 transition-colors">Services</a>
+        <a href="academy.html" class="hover:text-slate-950 transition-colors">Academy</a>
+        <a href="talent.html" class="hover:text-slate-950 transition-colors">Talent</a>
+        <a href="contact.html" class="text-[#0284c7] font-semibold border-b-2 border-[#0284c7] pb-1">Contact</a>
+      </nav>
+
+      <div class="hidden md:flex items-center">
+        <a href="contact.html" class="px-4 py-2 rounded-lg bg-[#007b5e] hover:bg-[#00684f] text-white text-xs font-semibold transition-all">
+          Request Assessment
+        </a>
+      </div>
+
+      <button id="menu-btn" class="md:hidden text-slate-700 hover:text-slate-950 focus:outline-none">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+      </button>
+    </div>
+
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-6 py-4 space-y-3">
+      <a href="index.html" class="block text-slate-700 hover:text-slate-950">Home</a>
+      <a href="about.html" class="block text-slate-700 hover:text-slate-950">About Us</a>
+      <a href="services.html" class="block text-slate-700 hover:text-slate-950">Services</a>
+      <a href="academy.html" class="block text-slate-700 hover:text-slate-950">Academy</a>
+      <a href="talent.html" class="block text-slate-700 hover:text-slate-950">Talent</a>
+      <a href="contact.html" class="block text-[#0284c7] font-semibold">Contact</a>
+    </div>
+  </header>
+
+  <!-- Clean Header Section -->
+  <section class="bg-white py-12 sm:py-14 border-b border-slate-200">
+    <div class="max-w-3xl mx-auto px-6 text-center">
+      <span class="text-[11px] font-bold text-[#0284c7] tracking-wider uppercase">Direct Contact & Booking</span>
+      <h1 class="text-2xl sm:text-3xl font-bold text-slate-900 mt-2 tracking-tight">
+        Request an Infrastructure Assessment
+      </h1>
+      <p class="text-slate-500 text-sm mt-2 leading-relaxed">
+        Let us evaluate your structured cabling, Wi-Fi coverage, or security systems. Fill in the form below or chat directly with our team on WhatsApp.
+      </p>
+    </div>
+  </section>
+
+  <!-- Contact Body -->
+  <section class="py-12 max-w-6xl mx-auto px-6 w-full flex-1">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      
+      <!-- Contact Info Cards -->
+      <div class="lg:col-span-4 space-y-4">
+        <h2 class="text-base font-bold text-slate-900">Direct Details</h2>
+
+        <div class="p-4 rounded-xl bg-white border border-slate-200 shadow-sm text-xs space-y-1">
+          <span class="text-slate-400 font-semibold block text-[11px] uppercase tracking-wide">Location</span>
+          <p class="font-semibold text-slate-900 text-sm">Gauteng, South Africa</p>
+          <p class="text-slate-500 leading-normal pt-1">On-site deployments across Gauteng, remote managed IT nationwide.</p>
+        </div>
+
+        <div class="p-4 rounded-xl bg-white border border-slate-200 shadow-sm text-xs space-y-1">
+          <span class="text-slate-400 font-semibold block text-[11px] uppercase tracking-wide">Phone & Direct Chat</span>
+          <a href="tel:+27672033731" class="font-semibold text-slate-900 text-sm hover:text-[#0284c7] block">+27 67 203 3731</a>
+          <div class="pt-2">
+            <a href="https://wa.me/27672033731" target="_blank" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md bg-[#007b5e] hover:bg-[#00684f] text-white font-medium text-xs transition-colors">
+              <span>💬</span> Message on WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <div class="p-4 rounded-xl bg-white border border-slate-200 shadow-sm text-xs space-y-1">
+          <span class="text-slate-400 font-semibold block text-[11px] uppercase tracking-wide">Email Inquiries</span>
+          <a href="mailto:info@bentechhub.co.za" class="font-semibold text-slate-900 text-sm hover:text-[#0284c7] block">info@bentechhub.co.za</a>
+          <a href="mailto:support@bentechhub.co.za" class="text-slate-500 hover:text-slate-800 block text-xs">support@bentechhub.co.za</a>
+        </div>
+      </div>
+
+      <!-- Clean Form Card -->
+      <div class="lg:col-span-8">
+        <div class="p-6 sm:p-7 rounded-xl bg-white border border-slate-200 shadow-sm">
+          <h2 class="text-base font-bold text-slate-900 mb-5">Send an Inquiry</h2>
+          
+          <form id="contactForm" action="https://api.web3forms.com/submit" method="POST" class="space-y-4">
+            
+            <input type="hidden" name="access_key" value="f07a77e4-7334-4607-b263-952f40df1236">
+            <input type="hidden" name="subject" value="New BenTechHub Website Inquiry">
+            <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="name" class="block text-xs font-medium text-slate-700 mb-1">Full Name</label>
+                <input type="text" name="name" id="name" required class="w-full bg-slate-50 border border-slate-200 rounded-lg px-3.5 py-2 text-sm text-slate-900 focus:outline-none focus:border-[#0284c7] focus:bg-white transition-colors" placeholder="John Doe">
+              </div>
+              
+              <div>
+                <label for="email" class="block text-xs font-medium text-slate-700 mb-1">Email Address</label>
+                <input type="email" name="email" id="email" required class="w-full bg-slate-50 border border-slate-200 rounded-lg px-3.5 py-2 text-sm text-slate-900 focus:outline-none focus:border-[#0284c7] focus:bg-white transition-colors" placeholder="john@company.com">
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="phone" class="block text-xs font-medium text-slate-700 mb-1">Phone Number (Optional)</label>
+                <input type="tel" name="phone" id="phone" class="w-full bg-slate-50 border border-slate-200 rounded-lg px-3.5 py-2 text-sm text-slate-900 focus:outline-none focus:border-[#0284c7] focus:bg-white transition-colors" placeholder="082 123 4567">
+              </div>
+
+              <div>
+                <label for="service" class="block text-xs font-medium text-slate-700 mb-1">Service Required</label>
+                <select name="service" id="service" class="w-full bg-slate-50 border border-slate-200 rounded-lg px-3.5 py-2 text-sm text-slate-900 focus:outline-none focus:border-[#0284c7] focus:bg-white transition-colors">
+                  <option value="General Inquiry">General Inquiry</option>
+                  <option value="WiFi Coverage Solutions">WiFi Coverage Solutions (From R1500)</option>
+                  <option value="Network Performance Fix">Network Performance Fix (From R500)</option>
+                  <option value="Managed IT Support">Managed IT Support (From R999/mo)</option>
+                  <option value="Business Network Setup">Business Network Setup (From R3000)</option>
+                  <option value="Business Continuity / Power Backup">Business Continuity & Power (From R800)</option>
+                  <option value="Cisco Academy Training">Cisco Academy Training</option>
+                  <option value="Hire Talent">Hire Talent</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label for="message" class="block text-xs font-medium text-slate-700 mb-1">Your Message</label>
+              <textarea name="message" id="message" rows="4" required class="w-full bg-slate-50 border border-slate-200 rounded-lg px-3.5 py-2 text-sm text-slate-900 focus:outline-none focus:border-[#0284c7] focus:bg-white transition-colors" placeholder="Describe your current setup or issue..."></textarea>
+            </div>
+
+            <button type="submit" id="submitBtn" class="w-full py-2.5 rounded-lg bg-[#0284c7] hover:bg-[#0369a1] text-white font-medium text-xs transition-colors shadow-sm cursor-pointer">
+              Submit Message
+            </button>
+            
+            <div id="formResult" class="text-xs font-semibold mt-3 text-center hidden"></div>
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+ <!-- Global Footer -->
+<footer class="bg-[#0f172a] text-slate-400 py-12 border-t border-slate-800 text-sm">
+  <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-8">
+    
+    <!-- Brand Title -->
+    <div>
+      <a href="index.html" class="inline-block text-xl font-bold tracking-tight text-white">
+        BenTech<span class="text-[#0284c7]">Hub</span>
+      </a>
+      <p class="mt-2 text-xs text-slate-400 leading-relaxed">
+        Professional Network, Security and IT Solutions for Homes, SMEs and Enterprises.
+      </p>
+      <div class="mt-4 inline-block bg-slate-800 border border-slate-700 px-2.5 py-1 rounded text-xs text-emerald-400 font-medium">
+        Level 1 B-BBEE Contributor
+      </div>
+    </div>
+
+    <!-- Solutions -->
+    <div>
+      <h4 class="text-white font-semibold mb-3">Solutions</h4>
+      <ul class="space-y-2 text-xs">
+        <li><a href="services.html#network" class="hover:text-white transition-colors">Network Infrastructure</a></li>
+        <li><a href="services.html#wifi" class="hover:text-white transition-colors">Wi-Fi Coverage</a></li>
+        <li><a href="services.html#cctv" class="hover:text-white transition-colors">CCTV & Security</a></li>
+        <li><a href="index.html#packages" class="hover:text-white transition-colors">Managed IT Support</a></li>
+      </ul>
+    </div>
+
+    <!-- Ecosystem -->
+    <div>
+      <h4 class="text-white font-semibold mb-3">Ecosystem</h4>
+      <ul class="space-y-2 text-xs">
+        <li><a href="academy.html" class="hover:text-white transition-colors">Cisco Certification Courses</a></li>
+        <li><a href="talent.html" class="hover:text-white transition-colors">Tech Talent Pool</a></li>
+        <li><a href="about.html" class="hover:text-white transition-colors">About & Leadership</a></li>
+      </ul>
+    </div>
+
+    <!-- Direct Contact -->
+    <div>
+      <h4 class="text-white font-semibold mb-3">Direct Contact</h4>
+      <p class="text-xs">Gauteng, South Africa</p>
+      <a href="tel:+27672033731" class="block text-xs mt-2 text-slate-200 hover:text-white">+27 67 203 3731</a>
+      <a href="mailto:info@bentechhub.co.za" class="block text-xs text-slate-200 hover:text-white">info@bentechhub.co.za</a>
+      <a href="https://wa.me/27672033731" target="_blank" class="inline-flex items-center gap-2 mt-4 px-3.5 py-1.5 rounded-lg bg-[#007b5e] hover:bg-[#00684f] text-white text-xs font-semibold shadow-sm transition-colors">
+        WhatsApp Us
+      </a>
+    </div>
+  </div>
+
+  <div class="max-w-7xl mx-auto px-6 mt-12 pt-6 border-t border-slate-800 flex flex-col md:flex-row justify-between items-center text-xs text-slate-500">
+    <p>© 2026 BenTechHub (Pty) Ltd. Reg: K2026222882. All rights reserved.</p>
+  </div>
+</footer>
+
+  <script>
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    if (menuBtn && mobileMenu) {
+      menuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+    }
+
+    const form = document.getElementById('contactForm');
+    const result = document.getElementById('formResult');
+    const submitBtn = document.getElementById('submitBtn');
+
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+      const formData = new FormData(form);
+      const object = Object.fromEntries(formData);
+      const json = JSON.stringify(object);
+
+      result.classList.remove('hidden', 'text-rose-600', 'text-emerald-600');
+      result.classList.add('text-slate-500');
+      result.innerHTML = "Sending...";
+      submitBtn.disabled = true;
+
+      fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'Accept': 'application/json'
+        },
+        body: json
+      })
+      .then(async (response) => {
+        let resJson = await response.json();
+        if (response.status == 200) {
+          result.innerHTML = "Thank you! Your message has been sent.";
+          result.classList.add('text-emerald-600');
+          result.classList.remove('text-slate-500');
+          form.reset();
+        } else {
+          result.innerHTML = resJson.message || "Failed to submit.";
+          result.classList.add('text-rose-600');
+          result.classList.remove('text-slate-500');
+        }
+      })
+      .catch(error => {
+        result.innerHTML = "Network error. Please try again or WhatsApp us.";
+        result.classList.add('text-rose-600');
+        result.classList.remove('text-slate-500');
+      })
+      .finally(() => {
+        submitBtn.disabled = false;
+        setTimeout(() => {
+          result.classList.add('hidden');
+        }, 6000);
+      });
+    });
+  </script>
+</body>
+</html>
